@@ -73,11 +73,11 @@ header.open #menu span:first-child{transform:translateY(4px) rotate(45deg)}heade
 .hero .wrap{width:100%;display:grid;gap:clamp(28px,4vw,48px)}
 .hl{display:grid;gap:clamp(28px,4vw,44px)}
 .hr{display:grid;gap:20px;align-content:end}
-.arch{display:none;width:100%;height:auto}
+.arch{display:block;width:100%;max-width:460px;height:auto;margin:4px auto 0}
 .arch text{fill:#f3f5f8;font-family:Syne,Inter,sans-serif}
 .arch .at1{font-size:28px;font-weight:700}.arch .at2{font:500 12px Inter,sans-serif;fill:#c3cad6}.arch .at3{font:500 14px Inter,sans-serif;fill:#9aa3b2}.arch .at4{font:600 15px Inter,sans-serif}.arch .at5{font:600 13px Inter,sans-serif}
-@media(min-width:1100px){.hero .hwrap{grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);align-items:center;column-gap:clamp(40px,5vw,96px)}.hero .hl h1{font-size:min(6.2vw,104px)}.hero .hl .hrow{grid-template-columns:minmax(0,1fr)}.hero .hl .lead{max-width:34ch}.arch{display:block}.glass{justify-self:stretch;width:auto}.hero{align-items:center}}
-.hero h1{font-size:clamp(36px,11.5vw,170px);line-height:.86;letter-spacing:-.045em;font-weight:800;display:grid}
+@media(min-width:1100px){.hero .hwrap{grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);align-items:center;column-gap:clamp(40px,5vw,96px)}.hero .hl h1{font-size:min(5.2vw,88px)}.hero .hl .hrow{grid-template-columns:minmax(0,1fr)}.hero .hl .lead{max-width:34ch}.arch{display:block}.glass{justify-self:stretch;width:auto}.hero{align-items:center}}
+.hero h1{font-size:clamp(34px,9.4vw,150px);line-height:.86;letter-spacing:-.045em;font-weight:800;display:grid}
 .hero h1 .o{color:transparent;-webkit-text-stroke:2px rgb(255 255 255 / .85)}
 .hero h1 .g{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;background-size:200% 100%;animation:shine 6s linear infinite}
 @keyframes shine{to{background-position:-200% 0}}
@@ -189,7 +189,7 @@ ul.chk li::before{content:"";width:24px;height:24px;border-radius:50%;background
 .btn.wa{background:#25d366;border-color:#25d366;color:#04210f;box-shadow:0 10px 40px -12px rgb(37 211 102 / .7)}
 .btn.wa:hover{background:#3ee07a}
 .fab{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:max(16px,env(safe-area-inset-bottom,0px));z-index:30;width:58px;height:58px;border-radius:50%;background:#25d366;color:#04210f;display:grid;place-items:center;box-shadow:0 12px 30px -8px rgb(0 0 0 / .6),0 0 0 6px rgb(37 211 102 / .18);transition:transform .2s}
-.fab:hover{transform:scale(1.06)}
+.fab:hover{transform:scale(1.06)}.fab.off{opacity:0;transform:scale(.7);pointer-events:none}.fab{transition:transform .25s,opacity .25s}@media(max-width:600px){.fab{width:52px;height:52px}.fab svg{width:26px;height:26px}}
 .fab svg{width:30px;height:30px}
 /* team */
 .people{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:clamp(32px,4vw,56px)}
@@ -223,7 +223,7 @@ details p{padding:0 0 24px;color:var(--mute);max-width:64ch}
 /* contact */
 .contact{overflow:hidden;isolation:isolate}
 .contact::before{content:"";position:absolute;width:90vmax;height:90vmax;left:50%;top:60%;transform:translate(-50%,-50%);background:radial-gradient(closest-side,rgb(255 90 60 / .28),rgb(47 107 255 / .12) 55%,transparent);z-index:-1}
-.contact .big{font:800 clamp(32px,8.6vw,150px)/.9 Syne,sans-serif;letter-spacing:-.05em}
+.contact .wanum{margin:-12px 0 0;color:var(--mute);font-size:15px}.contact .wanum a{color:var(--ink);font-weight:600;text-decoration:none}.contact .big{font:800 clamp(32px,8.6vw,150px)/.9 Syne,sans-serif;letter-spacing:-.05em}
 .contact .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:end;margin-top:clamp(32px,4vw,56px)}
 .ccard{display:grid;border-radius:24px;border:1px solid rgb(255 255 255 / .14);background:rgb(255 255 255 / .04);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);overflow:hidden}
 .ccard>a,.ccard>div{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:center;padding:20px 24px;border-bottom:1px solid var(--line)}
@@ -272,10 +272,10 @@ footer .meta{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 
   <div class="wrap hwrap">
    <div class="hl">
     <span class="kick"><span class="es">Servicios de tecnología para pymes de Paraguay y Uruguay</span><span class="en">Technology services for SMEs in Paraguay and Uruguay</span></span>
-    <h1><span class="es">Nube.</span><span class="en">Cloud.</span><span class="o">Software.</span><span class="g"><span class="es">IA.</span><span class="en">AI.</span></span></h1>
+    <h1><span><span class="es">Tu empresa,</span><span class="en">Your company,</span></span><span class="o"><span class="es">en la nube.</span><span class="en">in the cloud.</span></span><span class="g"><span class="es">Sin vueltas.</span><span class="en">No hassle.</span></span></h1>
     <div class="hrow">
       <div>
-        <p class="lead"><span class="es">Un solo equipo para llevar tu empresa a la nube, construir el software que te falta y mantenerlo todo funcionando. Con precio cerrado, sin horas sueltas.</span><span class="en">One team to move your business to the cloud, build the software you're missing, and keep it all running. At a fixed price, with no loose hours.</span></p>
+        <p class="lead"><span class="es">Nube, software a medida e IA con un solo equipo: migramos tu empresa, construimos lo que te falta y lo mantenemos funcionando. Con precio cerrado, sin horas sueltas.</span><span class="en">Cloud, custom software and AI from one team: we migrate your business, build what you're missing and keep it running. At a fixed price, with no loose hours.</span></p>
         <div class="cta">
           <a class="btn hot" data-wa href="https://wa.me/59899946874?text=Hola%20Cauce%2C%20quiero%20consultar%20por%20el%20diagn%C3%B3stico%20de%20nube." target="_blank" rel="noopener"><span class="es">Pedir un diagnóstico</span><span class="en">Request an assessment</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
           <a class="btn" href="#servicios"><span class="es">Ver servicios</span><span class="en">See services</span></a>
@@ -526,10 +526,10 @@ footer .meta{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 
   <div class="big"><span class="es">¿Hablamos<span class="grad">?</span></span><span class="en">Let's talk<span class="grad">.</span></span></div>
   <div class="grid">
     <div style="display:grid;gap:26px"><p class="lead" style="color:#c3cad6"><span class="es">Contanos qué tiene tu empresa hoy. Una charla de 30 minutos, sin compromiso, y te decimos si el diagnóstico tiene sentido para vos.</span><span class="en">Tell us what your business runs today. A 30-minute call, no strings attached, and we'll tell you whether the assessment makes sense for you.</span></p>
-    <div class="cta" style="margin:0"><a class="btn wa" data-wa href="https://wa.me/59899946874?text=Hola%20Cauce%2C%20quiero%20consultar%20por%20el%20diagn%C3%B3stico%20de%20nube." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l2 1c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg><span class="es">Escribinos por WhatsApp</span><span class="en">Message us on WhatsApp</span></a><a class="btn" href="mailto:jcmouy@gmail.com"><span class="es">Mandar un correo</span><span class="en">Send an email</span></a></div></div>
+    <div class="cta" style="margin:0"><a class="btn wa" data-wa href="https://wa.me/59899946874?text=Hola%20Cauce%2C%20quiero%20consultar%20por%20el%20diagn%C3%B3stico%20de%20nube." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l2 1c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg><span class="es">Escribinos por WhatsApp</span><span class="en">Message us on WhatsApp</span></a></div><p class="wanum"><span class="es">o llamanos al</span><span class="en">or call us at</span> <a href="tel:+59899946874">+598 99 946 874</a></p></div>
     <div class="ccard">
       <a href="mailto:jcmouy@gmail.com"><span><small><span class="es">Correo</span><span class="en">Email</span></small><b>jcmouy@gmail.com</b></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></a>
-      <a data-wa href="https://wa.me/59899946874?text=Hola%20Cauce%2C%20quiero%20consultar%20por%20el%20diagn%C3%B3stico%20de%20nube." target="_blank" rel="noopener"><span><small>WhatsApp</small><b>+598 99 946 874</b></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l1.3-4A8 8 0 1 1 8 18.7z"/></svg></a>
+      
       <div><span><small><span class="es">Dónde trabajamos</span><span class="en">Where we work</span></small><b><span class="es">Paraguay y Uruguay, en persona y a distancia</span><span class="en">Paraguay and Uruguay, on site and remote</span></b></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></div>
     </div>
   </div>
@@ -608,6 +608,7 @@ footer .meta{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 
   const io = new IntersectionObserver((es) => { visible = es[0].isIntersecting; cancelAnimationFrame(raf); if (visible && !still) draw(); });
   io.observe(cv);
 }
+(function(){var f=document.querySelector('.fab'),h=document.querySelector('.hero'),c=document.getElementById('contacto');if(!f||!h||!c||!('IntersectionObserver' in window))return;var a=false,b=false;function u(){f.classList.toggle('off',a||b)}new IntersectionObserver(function(e){a=e[0].isIntersecting;u()},{threshold:.15}).observe(h);new IntersectionObserver(function(e){b=e[0].isIntersecting;u()},{rootMargin:'0px 0px 30% 0px'}).observe(c)})();
 </script>
 </body>
 </html>
