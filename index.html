@@ -97,7 +97,7 @@ nav{max-width:calc(1280px + 10vw);margin-inline:auto;display:flex;align-items:ce
 .srow p{color:var(--mute);transition:color .3s}
 .srow:hover p{color:rgb(255 255 255 / .9)}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
-.chips span{font-size:13px;font-weight:500;padding:5px 12px;border-radius:999px;border:1px solid rgb(255 255 255 / .2)}
+.chips>span{font-size:13px;font-weight:500;padding:5px 12px;border-radius:999px;border:1px solid rgb(255 255 255 / .2)}
 .arrow{width:56px;height:56px;border-radius:50%;border:1px solid rgb(255 255 255 / .25);display:grid;place-items:center;transition:transform .3s,background .3s}
 .arrow svg{width:22px;height:22px}
 .srow:hover .arrow{transform:rotate(-45deg);background:#fff;color:#07080b}
@@ -345,7 +345,7 @@ footer .meta{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 
     <h2><span class="es">Sabés en todo momento cómo está tu nube.</span><span class="en">You always know how your cloud is doing.</span></h2>
     <p class="lead"><span class="es">Avance de la migración, disponibilidad, respaldos y costos, en un solo lugar y en palabras claras.</span><span class="en">Migration progress, uptime, backups and costs, in one place and in plain words.</span></p>
   </div>
-  <div class="dash" aria-label="Ejemplo de panel">
+  <div class="dash">
     <div class="top"><b><span class="es">Panel de tu nube</span><span class="en">Your cloud dashboard</span></b><span class="ex"><span class="es">Ejemplo ilustrativo</span><span class="en">Illustrative example</span></span></div>
     <div class="mrow"><div class="lbl"><span><span class="es">Migración</span><span class="en">Migration</span></span><b><span class="es">4 de 6 servidores</span><span class="en">4 of 6 servers</span></b></div><div class="bar"><i></i></div></div>
     <svg class="spark" viewBox="0 0 400 70" preserveAspectRatio="none" aria-hidden="true">
