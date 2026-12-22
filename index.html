@@ -16,7 +16,7 @@ body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-u
 html.en .es,html:not(.en) .en{display:none!important}
 a{color:inherit}
 h1,h2,h3{margin:0;font-family:Syne,Inter,sans-serif;font-weight:700;letter-spacing:-.02em}
-h2{font-size:clamp(34px,5.4vw,72px);line-height:1}
+h2{font-size:clamp(32px,4.4vw,60px);line-height:1.02}
 h3{font-size:22px;line-height:1.2}
 p{margin:0}
 ::selection{background:var(--coral);color:#fff}
@@ -37,7 +37,7 @@ p{margin:0}
 /* header */
 header{position:fixed;inset:0 0 auto;z-index:20;transition:background .25s,border-color .25s;border-bottom:1px solid transparent}
 header.solid{background:rgb(7 8 11 / .72);backdrop-filter:blur(14px) saturate(1.5);-webkit-backdrop-filter:blur(14px) saturate(1.5);border-color:var(--line)}
-nav{max-width:1280px;margin-inline:auto;display:flex;align-items:center;gap:26px;min-height:72px;padding-inline:max(5vw,16px)}
+nav{max-width:calc(1280px + 10vw);margin-inline:auto;display:flex;align-items:center;gap:26px;min-height:72px;padding-inline:max(5vw,16px)}
 .mark{display:flex;align-items:center;gap:12px;font:700 18px Syne,sans-serif;text-decoration:none;margin-right:auto;letter-spacing:-.01em}
 .mark svg{width:34px;height:34px;flex:none}
 .links{display:flex;gap:28px}
@@ -79,8 +79,8 @@ nav{max-width:1280px;margin-inline:auto;display:flex;align-items:center;gap:26px
 @keyframes roll{to{transform:translateX(-50%)}}
 
 /* statement */
-.state p{font:600 clamp(28px,4.2vw,58px)/1.12 Syne,sans-serif;letter-spacing:-.02em;max-width:22ch}
-.state p em{font-style:normal;color:var(--dim)}
+.state .say{font:600 clamp(28px,4.2vw,58px)/1.12 Syne,sans-serif;letter-spacing:-.02em;max-width:22ch}
+.state .say em{font-style:normal;color:var(--dim)}
 .pillars{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:24px;overflow:hidden;margin-top:clamp(48px,6vw,80px)}
 .pillars div{background:var(--bg);padding:clamp(24px,3vw,40px);display:grid;gap:12px;align-content:start}
 .pillars b{font:700 clamp(30px,3.4vw,46px)/1 Syne,sans-serif;letter-spacing:-.03em}
@@ -261,7 +261,7 @@ footer .meta{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 
 <section class="band state">
 <div class="wrap">
   <span class="kick"><span class="es">Quiénes somos</span><span class="en">Who we are</span></span>
-  <p style="margin-top:28px"><span class="es">Un equipo chico que trabaja con IA. <em>Por eso te cobramos por resultado, no por hora,</em> y te atiende quien construye.</span><span class="en">A small team that works with AI. <em>That's why we charge for results, not hours,</em> and the people who build it answer you.</span></p>
+  <p class="say" style="margin-top:28px"><span class="es">Un equipo chico que trabaja con IA. <em>Por eso te cobramos por resultado, no por hora,</em> y te atiende quien construye.</span><span class="en">A small team that works with AI. <em>That's why we charge for results, not hours,</em> and the people who build it answer you.</span></p>
   <div class="pillars">
     <div><b class="grad"><span class="es">2 semanas</span><span class="en">2 weeks</span></b><p><span class="es">para saber qué tenés y qué te conviene.</span><span class="en">to learn what you have and what makes sense.</span></p></div>
     <div><b class="grad"><span class="es">Precio cerrado</span><span class="en">Fixed price</span></b><p><span class="es">por proyecto, acordado antes de empezar.</span><span class="en">per project, agreed before we start.</span></p></div>
