@@ -4,4 +4,4 @@ Página de una sola pieza (`index.html`), en español e inglés, para presentar 
 
 Para publicarla con GitHub Pages: Settings → Pages → Deploy from a branch → `main` / root.
 
-Prueba de concepto. Nombre provisorio: Nimbo Sur. Pendiente: nombres, fotos y LinkedIn del equipo, y precio del diagnóstico.
+Prueba de concepto. Nombre: Cauce. Pendiente: nombres, fotos y LinkedIn del equipo, y precio del diagnóstico.
