@@ -22,7 +22,7 @@
 <style>
 :root{color-scheme:dark;--bg:#07080b;--bg2:#0d0f14;--ink:#f3f5f8;--mute:#9aa3b2;--dim:#7f889a;--line:rgb(255 255 255 / .1);--blue:#2f6bff;--cyan:#38d6ff;--coral:#ff5a3c;--grad:linear-gradient(100deg,#38d6ff 0%,#2f6bff 45%,#ff5a3c 100%)}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:80px}
+html{scroll-behavior:smooth;scroll-padding-top:80px;overflow-x:hidden}@supports(overflow:clip){html{overflow-x:clip}}.band{overflow-x:clip}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
 html.en .es,html:not(.en) .en{display:none!important}
 a{color:inherit}
