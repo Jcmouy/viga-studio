@@ -205,7 +205,7 @@ ul.chk li::before{content:"";width:24px;height:24px;border-radius:50%;background
 .sect>span:hover{background:rgb(255 255 255 / .06);border-color:rgb(255 255 255 / .3)}
 .pilot{margin-top:clamp(48px,6vw,80px);display:grid;grid-template-columns:minmax(0,1.4fr) auto;gap:28px;align-items:center;padding:clamp(26px,4vw,48px);border-radius:28px;background:linear-gradient(120deg,rgb(255 90 60 / .16),rgb(47 107 255 / .12));border:1px solid rgb(255 90 60 / .35)}
 .pilot h3{font-size:clamp(26px,3vw,40px);line-height:1.05}
-.pilot p{color:#c3cad6;margin-top:12px;max-width:60ch}
+.pilot p{color:#c3cad6;margin-top:12px;max-width:60ch}.pilot ul.chk{margin-top:18px;color:#c3cad6;gap:12px}
 @media(max-width:760px){.pilot{grid-template-columns:minmax(0,1fr)}}
 
 /* faq */
@@ -342,7 +342,7 @@ footer .meta{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 
 <section class="band state">
 <div class="wrap">
   <div class="sl"><span class="kick"><span class="es">Quiénes somos</span><span class="en">Who we are</span></span>
-  <p class="say" style="margin-top:28px"><span class="es">Un equipo chico que trabaja con IA. <em>Por eso te cobramos por resultado, no por hora,</em> y te atiende quien construye.</span><span class="en">A small team that works with AI. <em>That's why we charge for results, not hours,</em> and the people who build it answer you.</span></p></div>
+  <p class="say" style="margin-top:28px"><span class="es">Usamos IA en cada etapa del trabajo. <em>Por eso te cobramos por resultado, no por hora,</em> y te atiende directo quien construye tu sistema.</span><span class="en">We use AI at every stage of the work. <em>That's why we charge for results, not hours,</em> and the people who build your system answer you directly.</span></p></div>
 </div>
 </section>
 
@@ -447,7 +447,7 @@ footer .meta{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 
 <section class="band team" id="equipo" style="padding-top:0">
 <div class="wrap">
   <span class="kick"><span class="es">Equipo</span><span class="en">Team</span></span>
-  <h2 style="margin-top:20px;max-width:18ch"><span class="es">Tres socios: dos que construyen y uno que te acompaña.</span><span class="en">Three partners: two who build and one who looks after you.</span></h2>
+  <h2 style="margin-top:20px;max-width:18ch"><span class="es">Quien construye tu sistema es quien te atiende.</span><span class="en">The people who build your system are the ones who answer you.</span></h2>
   <div class="people">
     <article>
       <div class="ava" style="--g:linear-gradient(135deg,#38d6ff,#2f6bff)"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5"/></svg></div>
@@ -482,10 +482,14 @@ footer .meta{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 
   </div>
   <div class="pilot">
     <div>
-      <h3><span class="es">Buscamos las primeras empresas para un piloto.</span><span class="en">We're looking for our first pilot companies.</span></h3>
-      <p><span class="es">Un proyecto chico y de bajo riesgo, con avances visibles en semanas. Si funciona, seguimos juntos. Si no, te quedás con el diagnóstico y el plan.</span><span class="en">A small, low-risk project with visible progress within weeks. If it works, we keep going together. If not, you keep the assessment and the plan.</span></p>
+      <h3><span class="es">Lo que dejamos por escrito antes de empezar.</span><span class="en">What we put in writing before we start.</span></h3>
+      <ul class="chk">
+        <li><span class="es">Precio cerrado: el que acordamos es el que pagás.</span><span class="en">Fixed price: what we agree is what you pay.</span></li>
+        <li><span class="es">Migración por etapas, sin frenar tu operación.</span><span class="en">Migration in stages, without stopping your operations.</span></li>
+        <li><span class="es">El diagnóstico y el plan son tuyos, sigas o no con nosotros.</span><span class="en">The assessment and the plan are yours, whether or not you continue with us.</span></li>
+      </ul>
     </div>
-    <a class="btn hot" data-wa="piloto" href="https://wa.me/59899946874?text=Hola%20Cauce%2C%20quiero%20postular%20mi%20empresa%20al%20piloto." target="_blank" rel="noopener"><span class="es">Postular mi empresa</span><span class="en">Apply with my company</span></a>
+    <a class="btn hot" data-wa href="https://wa.me/59899946874?text=Hola%20Cauce%2C%20quiero%20consultar%20por%20el%20diagn%C3%B3stico%20de%20nube." target="_blank" rel="noopener"><span class="es">Pedir un diagnóstico</span><span class="en">Request an assessment</span></a>
   </div>
 </div>
 </section>
@@ -544,8 +548,7 @@ footer .meta{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 
     btn.setAttribute('aria-label', l === 'en' ? 'Cambiar a español' : 'Switch to English');
     document.title = l === 'en' ? 'Cauce · Cloud and software' : 'Cauce · Nube y software';
     const msg = l === 'en' ? "Hi Cauce, I'd like to ask about the cloud assessment." : 'Hola Cauce, quiero consultar por el diagnóstico de nube.';
-    const pil = l === 'en' ? "Hi Cauce, I'd like to apply my company for the pilot." : 'Hola Cauce, quiero postular mi empresa al piloto.';
-    document.querySelectorAll('[data-wa]').forEach(a => { a.href = 'https://wa.me/59899946874?text=' + encodeURIComponent(a.dataset.wa === 'piloto' ? pil : msg); });
+    document.querySelectorAll('[data-wa]').forEach(a => { a.href = 'https://wa.me/59899946874?text=' + encodeURIComponent(msg); });
     try { localStorage.setItem('lang', l); } catch (e) {}
   };
   let start = 'es';
