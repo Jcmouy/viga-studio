@@ -7,5 +7,5 @@ figure{margin:0}figcaption{margin-bottom:3px}iframe{border:1px solid #555;backgr
 <figure><figcaption>375</figcaption><iframe width="375" height="940"></iframe></figure>
 <figure><figcaption>412</figcaption><iframe width="412" height="940"></iframe></figure>
 <figure><figcaption>430</figcaption><iframe width="430" height="940"></iframe></figure>
-<script>document.querySelectorAll('iframe').forEach(function(f){f.src='index.html?d='+f.width+location.hash})</script>
+<script>document.querySelectorAll('iframe').forEach(function(f){f.src='index.html?d='+f.width+'#'+(new URLSearchParams(location.search).get('s')||'inicio')})</script>
 </body></html>
