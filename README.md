@@ -4,4 +4,4 @@ Página de una sola pieza (`index.html`), en español e inglés, para presentar 
 
 Para publicarla con GitHub Pages: Settings → Pages → Deploy from a branch → `main` / root.
 
-Prueba de concepto. Nombre: Viga Studio. Pendiente: nombres, fotos y LinkedIn del equipo, y precio del diagnóstico.
+Prueba de concepto, en español, portugués e inglés. Nombre: Viga Studio. Pendiente: nombres, fotos y LinkedIn del equipo, y precio del diagnóstico.

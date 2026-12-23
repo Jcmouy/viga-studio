@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Viga Studio · Nube, software e IA</title>
-<meta name="claude:search" content="Sitio web bilingüe de Viga Studio, en español e inglés, de una empresa de servicios de tecnología para empresas: migración a la nube por etapas, plan de cuidado mensual, software a medida e IA para uso interno. Estilo oscuro y cinematográfico, como las webs de grandes consultoras tecnológicas: tipografía enorme, red de partículas animada, cinta de tecnologías en movimiento, servicios en filas grandes, panel de ejemplo, preguntas frecuentes y contacto. Tiene un botón para cambiar de idioma.">
-<meta name="description" content="Viga Studio: migración a la nube por etapas, software a medida e IA para empresas de Paraguay y Uruguay. Diagnóstico de nube en 2 semanas.">
+<meta name="claude:search" content="Sitio web de Viga Studio, en español, portugués e inglés, de una empresa de servicios de tecnología para empresas: migración a la nube por etapas, plan de cuidado mensual, software a medida e IA para uso interno. Estilo oscuro y cinematográfico, como las webs de grandes consultoras tecnológicas: tipografía enorme, red de partículas animada, cinta en movimiento con los tipos de sistemas que construyen, servicios en filas grandes, panel de ejemplo, preguntas frecuentes y contacto. Tiene un selector de idioma.">
+<meta name="description" content="Viga Studio: migración a la nube por etapas, software a medida e IA para empresas. Diagnóstico de nube en 2 semanas.">
 <meta name="theme-color" content="#07080b">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Viga Studio · Nube, software e IA para empresas">
-<meta property="og:description" content="Diagnóstico de nube en 2 semanas, migración por etapas y un plan de cuidado que lo mantiene funcionando. Paraguay y Uruguay.">
+<meta property="og:description" content="Diagnóstico de nube en 2 semanas, migración por etapas y un plan de cuidado que lo mantiene funcionando. Oficinas en Uruguay y Paraguay.">
 <meta property="og:image" content="https://jcmouy.github.io/web-servicios/og.png">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta property="og:url" content="https://jcmouy.github.io/web-servicios/">
@@ -24,7 +24,7 @@
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:80px;overflow-x:hidden}@supports(overflow:clip){html{overflow-x:clip}}.band{overflow-x:clip}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
-html.en .es,html:not(.en) .en{display:none!important}
+html[data-l=en] .es,html[data-l=pt] .es,html:not([data-l=en]) .en,html:not([data-l=pt]) .pt{display:none!important}
 a{color:inherit}
 h1,h2,h3{margin:0;font-family:Syne,Inter,sans-serif;font-weight:700;letter-spacing:-.02em}
 h2{font-size:clamp(32px,4.4vw,60px);line-height:1.02}
@@ -54,7 +54,7 @@ nav{max-width:calc(1360px + 10vw);margin-inline:auto;display:flex;align-items:ce
 .links{display:flex;gap:28px}
 .links a{text-decoration:none;font-weight:500;color:var(--mute);transition:color .2s}
 .links a:hover{color:var(--ink)}
-#lang{min-height:44px;min-width:52px;border-radius:999px;border:1px solid var(--line);background:rgb(255 255 255 / .05);color:var(--ink);font:600 14px Inter,sans-serif;cursor:pointer}
+#lang{-webkit-appearance:none;appearance:none;min-height:44px;padding:0 32px 0 16px;border-radius:999px;border:1px solid var(--line);background:rgb(255 255 255 / .05) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23f3f5f8' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat right 13px center/11px 8px;color:var(--ink);font:600 14px Inter,sans-serif;cursor:pointer}#lang:hover{border-color:rgb(255 255 255 / .3)}#lang option{color:#07080b;background:#fff}
 .navcta{min-height:44px;padding:0 20px}
 #menu{display:none;width:44px;height:44px;border-radius:999px;border:1px solid var(--line);background:rgb(255 255 255 / .05);cursor:pointer;flex-direction:column;align-items:center;justify-content:center;gap:6px}
 #menu span{display:block;width:18px;height:2px;background:var(--ink);border-radius:2px;transition:transform .2s}
@@ -76,8 +76,8 @@ header.open #menu span:first-child{transform:translateY(4px) rotate(45deg)}heade
 .arch{display:block;width:100%;max-width:460px;height:auto;margin:4px auto 0}
 .arch text{fill:#f3f5f8;font-family:Syne,Inter,sans-serif}
 .arch .at1{font-size:28px;font-weight:700}.arch .at2{font:500 12px Inter,sans-serif;fill:#c3cad6}.arch .at3{font:500 14px Inter,sans-serif;fill:#9aa3b2}.arch .at4{font:600 15px Inter,sans-serif}.arch .at5{font:600 13px Inter,sans-serif}
-@media(min-width:1100px){.hero .hwrap{grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);align-items:center;column-gap:clamp(40px,5vw,96px)}.hero .hl h1{font-size:min(6vw,96px)}html.en .hero .hl h1{font-size:min(5vw,82px)}.hero .hl .hrow{grid-template-columns:minmax(0,1fr)}.hero .hl .lead{max-width:34ch}.arch{display:block}.glass{justify-self:stretch;width:auto}.hero{align-items:center}}
-.hero h1>span{white-space:nowrap;justify-self:start;width:max-content;max-width:none}html.en .hero h1{font-size:clamp(26px,10vw,150px)}@media(max-width:700px){.hero .hl h1{line-height:.98}}.hero h1{font-size:clamp(30px,12vw,150px);line-height:.9;letter-spacing:-.035em;font-weight:700;display:grid}
+@media(min-width:1100px){.hero .hwrap{grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);align-items:center;column-gap:clamp(40px,5vw,96px)}.hero .hl h1{font-size:min(6vw,96px)}html:is([data-l=en],[data-l=pt]) .hero .hl h1{font-size:min(5vw,82px)}.hero .hl .hrow{grid-template-columns:minmax(0,1fr)}.hero .hl .lead{max-width:34ch}.arch{display:block}.glass{justify-self:stretch;width:auto}.hero{align-items:center}}
+.hero h1>span{white-space:nowrap;justify-self:start;width:max-content;max-width:none}html:is([data-l=en],[data-l=pt]) .hero h1{font-size:clamp(26px,10vw,150px)}@media(max-width:700px){.hero .hl h1{line-height:.98}}.hero h1{font-size:clamp(30px,12vw,150px);line-height:.9;letter-spacing:-.035em;font-weight:700;display:grid}
 .hero h1 .o{color:var(--ink)}
 .hero h1 .g{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;background-size:200% 100%;animation:shine 6s linear infinite}
 @keyframes shine{to{background-position:-200% 0}}
@@ -240,6 +240,7 @@ footer .word{font:700 clamp(52px,14vw,230px)/.95 Poppins,sans-serif;letter-spaci
 footer .meta{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 28px;color:var(--dim);font-size:14px}
 
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+.ccard small .flag{width:20px;height:14px;border-radius:2px;vertical-align:-2px;margin-right:8px;box-shadow:0 0 0 1px rgb(255 255 255 / .15)}.ccard .soon{color:var(--mute);font-weight:500}
 </style>
 </head>
 <body>
@@ -251,15 +252,15 @@ footer .meta{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 
     <span class="wm"><b>Viga</b> Studio</span>
   </a>
   <div class="links" id="links">
-    <a href="#servicios"><span class="es">Servicios</span><span class="en">Services</span></a>
-    <a href="#oferta"><span class="es">Diagnóstico</span><span class="en">Assessment</span></a>
-    <a href="#abono"><span class="es">Plan de cuidado</span><span class="en">Care plan</span></a>
-    <a href="#equipo"><span class="es">Equipo</span><span class="en">Team</span></a>
-    <a href="#preguntas"><span class="es">Preguntas</span><span class="en">FAQ</span></a>
-    <a href="#contacto"><span class="es">Contacto</span><span class="en">Contact</span></a>
+    <a href="#servicios"><span class="es">Servicios</span><span class="en">Services</span><span class="pt">Serviços</span></a>
+    <a href="#oferta"><span class="es">Diagnóstico</span><span class="en">Assessment</span><span class="pt">Diagnóstico</span></a>
+    <a href="#abono"><span class="es">Plan de cuidado</span><span class="en">Care plan</span><span class="pt">Plano de cuidado</span></a>
+    <a href="#equipo"><span class="es">Equipo</span><span class="en">Team</span><span class="pt">Equipe</span></a>
+    <a href="#preguntas"><span class="es">Preguntas</span><span class="en">FAQ</span><span class="pt">Perguntas</span></a>
+    <a href="#contacto"><span class="es">Contacto</span><span class="en">Contact</span><span class="pt">Contato</span></a>
   </div>
-  <button id="lang" type="button" aria-label="Switch to English">EN</button>
-  <a class="btn hot navcta" data-wa href="https://wa.me/59899946874?text=Hola%20Viga%20Studio%2C%20quiero%20agendar%20una%20charla%20de%2030%20minutos." target="_blank" rel="noopener"><span class="es">Hablemos</span><span class="en">Let's talk</span></a>
+  <select id="lang" aria-label="Idioma · Language"><option value="es">ES</option><option value="pt">PT</option><option value="en">EN</option></select>
+  <a class="btn hot navcta" data-wa href="https://wa.me/59899946874?text=Hola%20Viga%20Studio%2C%20quiero%20agendar%20una%20charla%20de%2030%20minutos." target="_blank" rel="noopener"><span class="es">Hablemos</span><span class="en">Let's talk</span><span class="pt">Vamos falar</span></a>
   <button id="menu" type="button" aria-label="Menú" aria-expanded="false" aria-controls="links"><span></span><span></span></button>
 </nav>
 </header>
@@ -271,14 +272,14 @@ footer .meta{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 
   <canvas id="net" aria-hidden="true"></canvas>
   <div class="wrap hwrap">
    <div class="hl">
-    <span class="kick"><span class="es">Servicios de tecnología para empresas de Paraguay y Uruguay</span><span class="en">Technology services for companies in Paraguay and Uruguay</span></span>
-    <h1><span><span class="es">Tu empresa,</span><span class="en">Your company,</span></span><span class="o"><span class="es">en la nube.</span><span class="en">in the cloud.</span></span><span class="g"><span class="es">Sin vueltas.</span><span class="en">No hassle.</span></span></h1>
+    <span class="kick"><span class="es">Servicios de tecnología para empresas</span><span class="en">Technology services for companies</span><span class="pt">Serviços de tecnologia para empresas</span></span>
+    <h1><span><span class="es">Tu empresa,</span><span class="en">Your company,</span><span class="pt">Sua empresa,</span></span><span class="o"><span class="es">en la nube.</span><span class="en">in the cloud.</span><span class="pt">na nuvem.</span></span><span class="g"><span class="es">Sin vueltas.</span><span class="en">No hassle.</span><span class="pt">Sem rodeios.</span></span></h1>
     <div class="hrow">
       <div>
-        <p class="lead"><span class="es">Nube, software a medida e IA con un solo equipo: migramos tu empresa, construimos lo que te falta y lo mantenemos funcionando. Con presupuesto cerrado y plazos por escrito.</span><span class="en">Cloud, custom software and AI from one team: we migrate your business, build what you're missing and keep it running. With a fixed quote and timelines in writing.</span></p>
+        <p class="lead"><span class="es">Nube, software a medida e IA con un solo equipo: migramos tu empresa, construimos lo que te falta y lo mantenemos funcionando. Con presupuesto cerrado y plazos por escrito.</span><span class="en">Cloud, custom software and AI from one team: we migrate your business, build what you're missing and keep it running. With a fixed quote and timelines in writing.</span><span class="pt">Nuvem, software sob medida e IA com uma só equipe: migramos sua empresa, construímos o que falta e mantemos tudo funcionando. Com orçamento fechado e prazos por escrito.</span></p>
         <div class="cta">
-          <a class="btn hot" data-wa href="https://wa.me/59899946874?text=Hola%20Viga%20Studio%2C%20quiero%20agendar%20una%20charla%20de%2030%20minutos." target="_blank" rel="noopener"><span class="es">Charla gratis de 30 min</span><span class="en">Free 30-min call</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-          <a class="btn" href="#servicios"><span class="es">Ver servicios</span><span class="en">See services</span></a>
+          <a class="btn hot" data-wa href="https://wa.me/59899946874?text=Hola%20Viga%20Studio%2C%20quiero%20agendar%20una%20charla%20de%2030%20minutos." target="_blank" rel="noopener"><span class="es">Charla gratis de 30 min</span><span class="en">Free 30-min call</span><span class="pt">Conversa grátis de 30 min</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <a class="btn" href="#servicios"><span class="es">Ver servicios</span><span class="en">See services</span><span class="pt">Ver serviços</span></a>
         </div>
       </div>
     </div>
@@ -299,7 +300,7 @@ footer .meta{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 
         <path id="p4" d="M360 204 C412 246 372 428 402 428"/>
       </g>
       <path d="M196 214 h168 a54 54 0 0 0 4 -107.6 a80 80 0 0 0 -150 -16 a58 58 0 0 0 -22 123.6z" fill="url(#cf)" stroke="url(#ag)" stroke-width="3"/>
-      <text x="280" y="160" text-anchor="middle" class="at1"><tspan class="es">Nube</tspan><tspan class="en">Cloud</tspan></text>
+      <text x="280" y="160" text-anchor="middle" class="at1"><tspan class="es">Nube</tspan><tspan class="en">Cloud</tspan><tspan class="pt">Nuvem</tspan></text>
       <text x="280" y="184" text-anchor="middle" class="at2">AWS · Google Cloud · Azure</text>
       <g transform="translate(50 300)">
         <rect width="120" height="138" rx="14" fill="url(#card)" stroke="rgba(255,255,255,.14)"/>
@@ -307,11 +308,11 @@ footer .meta{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 
         <g fill="#3ee08f"><circle cx="28" cy="30" r="4"/><circle cx="28" cy="68" r="4"/><circle cx="28" cy="106" r="4" fill="#ff5a3c"/></g>
         <g stroke="rgba(255,255,255,.25)" stroke-width="3" stroke-linecap="round"><path d="M44 30h48M44 68h48M44 106h48"/></g>
       </g>
-      <text x="110" y="466" text-anchor="middle" class="at3"><tspan class="es">Tu oficina hoy</tspan><tspan class="en">Your office today</tspan></text>
+      <text x="110" y="466" text-anchor="middle" class="at3"><tspan class="es">Tu oficina hoy</tspan><tspan class="en">Your office today</tspan><tspan class="pt">Seu escritório hoje</tspan></text>
       <g class="apps">
-        <g transform="translate(402 262)"><rect width="146" height="52" rx="12" fill="url(#card)" stroke="rgba(255,255,255,.14)"/><rect x="12" y="14" width="24" height="24" rx="6" fill="#2f6bff"/><path d="M18 22h12M18 27h8" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/><text x="46" y="32" class="at4"><tspan class="es">App web</tspan><tspan class="en">Web app</tspan></text></g>
-        <g transform="translate(402 332)"><rect width="146" height="52" rx="12" fill="url(#card)" stroke="rgba(255,255,255,.14)"/><rect x="16" y="12" width="16" height="28" rx="4" fill="none" stroke="#38d6ff" stroke-width="2.4"/><text x="46" y="32" class="at4"><tspan class="es">App móvil</tspan><tspan class="en">Mobile app</tspan></text></g>
-        <g transform="translate(402 402)"><rect width="146" height="52" rx="12" fill="url(#card)" stroke="rgba(255,90,60,.5)"/><path d="M14 16h24v14H24l-6 6v-6h-4z" fill="#ff5a3c"/><text x="46" y="32" class="at4"><tspan class="es">Asistente IA</tspan><tspan class="en">AI assistant</tspan></text></g>
+        <g transform="translate(402 262)"><rect width="146" height="52" rx="12" fill="url(#card)" stroke="rgba(255,255,255,.14)"/><rect x="12" y="14" width="24" height="24" rx="6" fill="#2f6bff"/><path d="M18 22h12M18 27h8" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/><text x="46" y="32" class="at4"><tspan class="es">App web</tspan><tspan class="en">Web app</tspan><tspan class="pt">App web</tspan></text></g>
+        <g transform="translate(402 332)"><rect width="146" height="52" rx="12" fill="url(#card)" stroke="rgba(255,255,255,.14)"/><rect x="16" y="12" width="16" height="28" rx="4" fill="none" stroke="#38d6ff" stroke-width="2.4"/><text x="46" y="32" class="at4"><tspan class="es">App móvil</tspan><tspan class="en">Mobile app</tspan><tspan class="pt">App móvel</tspan></text></g>
+        <g transform="translate(402 402)"><rect width="146" height="52" rx="12" fill="url(#card)" stroke="rgba(255,90,60,.5)"/><path d="M14 16h24v14H24l-6 6v-6h-4z" fill="#ff5a3c"/><text x="46" y="32" class="at4"><tspan class="es">Asistente IA</tspan><tspan class="en">AI assistant</tspan><tspan class="pt">Assistente IA</tspan></text></g>
       </g>
       <g fill="#7fe3ff">
         <circle r="4.5"><animateMotion dur="2.6s" repeatCount="indefinite"><mpath href="#p1"/></animateMotion></circle>
@@ -320,54 +321,58 @@ footer .meta{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 
         <circle r="4" fill="#9fb6ff"><animateMotion dur="2.6s" begin=".9s" repeatCount="indefinite"><mpath href="#p3"/></animateMotion></circle>
         <circle r="4" fill="#ff8a6b"><animateMotion dur="3s" begin="1.4s" repeatCount="indefinite"><mpath href="#p4"/></animateMotion></circle>
       </g>
-      <g transform="translate(330 40)"><rect width="168" height="40" rx="20" fill="rgba(13,17,28,.9)" stroke="rgba(255,255,255,.16)"/><circle cx="22" cy="20" r="5" fill="#3ee08f"/><text x="36" y="25" class="at5"><tspan class="es">Migración al 67 %</tspan><tspan class="en">Migration at 67%</tspan></text></g>
+      <g transform="translate(330 40)"><rect width="168" height="40" rx="20" fill="rgba(13,17,28,.9)" stroke="rgba(255,255,255,.16)"/><circle cx="22" cy="20" r="5" fill="#3ee08f"/><text x="36" y="25" class="at5"><tspan class="es">Migración al 67 %</tspan><tspan class="en">Migration at 67%</tspan><tspan class="pt">Migração em 67 %</tspan></text></g>
     </svg>
       <a class="glass" href="#oferta">
-        <span class="t"><span class="live"></span><span class="es">Primer paso</span><span class="en">First step</span></span>
-        <b><span class="es">Diagnóstico de nube en 2&nbsp;semanas, con un plan claro al final</span><span class="en">Cloud assessment in 2&nbsp;weeks, ending in a clear plan</span></b>
-        <span class="go"><span class="es">Ver qué incluye</span><span class="en">See what's included</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <span class="t"><span class="live"></span><span class="es">Primer paso</span><span class="en">First step</span><span class="pt">Primeiro passo</span></span>
+        <b><span class="es">Diagnóstico de nube en 2&nbsp;semanas, con un plan claro al final</span><span class="en">Cloud assessment in 2&nbsp;weeks, ending in a clear plan</span><span class="pt">Diagnóstico de nuvem em 2&nbsp;semanas, com um plano claro no final</span></b>
+        <span class="go"><span class="es">Ver qué incluye</span><span class="en">See what's included</span><span class="pt">Ver o que inclui</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
       </a>
    </div>
   </div>
 </section>
 
 <div class="marq">
-  <p class="mlab"><span class="es">Trabajamos con</span><span class="en">We work with</span></p>
+  <p class="mlab"><span class="es">Lo que construimos</span><span class="en">What we build</span><span class="pt">O que construímos</span></p>
   <div class="track" aria-hidden="true">
-    <span>AWS</span><span>Google Cloud</span><span>Microsoft Azure</span><span>Kubernetes</span><span>Terraform</span><span>PostgreSQL</span><span>React</span><span>Python</span><span>Node.js</span><span>Docker</span>
-    <span>AWS</span><span>Google Cloud</span><span>Microsoft Azure</span><span>Kubernetes</span><span>Terraform</span><span>PostgreSQL</span><span>React</span><span>Python</span><span>Node.js</span><span>Docker</span>
+    <span><span class="es">Sistemas web</span><span class="en">Web systems</span><span class="pt">Sistemas web</span></span><span><span class="es">Apps móviles</span><span class="en">Mobile apps</span><span class="pt">Apps móveis</span></span><span><span class="es">Migración a la nube</span><span class="en">Cloud migration</span><span class="pt">Migração para a nuvem</span></span><span><span class="es">Asistentes con IA</span><span class="en">AI assistants</span><span class="pt">Assistentes com IA</span></span><span><span class="es">Integraciones</span><span class="en">Integrations</span><span class="pt">Integrações</span></span><span><span class="es">Portales de clientes</span><span class="en">Customer portals</span><span class="pt">Portais de clientes</span></span><span><span class="es">Tableros de gestión</span><span class="en">Management dashboards</span><span class="pt">Painéis de gestão</span></span><span><span class="es">Automatización de tareas</span><span class="en">Task automation</span><span class="pt">Automação de tarefas</span></span><span><span class="es">Respaldos y seguridad</span><span class="en">Backups and security</span><span class="pt">Backups e segurança</span></span>
+    <span><span class="es">Sistemas web</span><span class="en">Web systems</span><span class="pt">Sistemas web</span></span><span><span class="es">Apps móviles</span><span class="en">Mobile apps</span><span class="pt">Apps móveis</span></span><span><span class="es">Migración a la nube</span><span class="en">Cloud migration</span><span class="pt">Migração para a nuvem</span></span><span><span class="es">Asistentes con IA</span><span class="en">AI assistants</span><span class="pt">Assistentes com IA</span></span><span><span class="es">Integraciones</span><span class="en">Integrations</span><span class="pt">Integrações</span></span><span><span class="es">Portales de clientes</span><span class="en">Customer portals</span><span class="pt">Portais de clientes</span></span><span><span class="es">Tableros de gestión</span><span class="en">Management dashboards</span><span class="pt">Painéis de gestão</span></span><span><span class="es">Automatización de tareas</span><span class="en">Task automation</span><span class="pt">Automação de tarefas</span></span><span><span class="es">Respaldos y seguridad</span><span class="en">Backups and security</span><span class="pt">Backups e segurança</span></span>
   </div>
 </div>
 
 <section class="band state">
 <div class="wrap">
-  <div class="sl"><span class="kick"><span class="es">Quiénes somos</span><span class="en">Who we are</span></span>
-  <p class="say" style="margin-top:28px"><span class="es">Somos un equipo senior que trabaja con IA. <em>Entregamos más rápido, trabajamos por resultados</em> y te atiende directo quien construye tu sistema.</span><span class="en">We're a senior team that works with AI. <em>We deliver faster, we work for results,</em> and the people who build your system answer you directly.</span></p></div>
+  <div class="sl"><span class="kick"><span class="es">Quiénes somos</span><span class="en">Who we are</span><span class="pt">Quem somos</span></span>
+  <p class="say" style="margin-top:28px"><span class="es">Somos un equipo senior que trabaja con IA. <em>Entregamos más rápido, trabajamos por resultados</em> y te atiende directo quien construye tu sistema.</span><span class="en">We're a senior team that works with AI. <em>We deliver faster, we work for results,</em> and the people who build your system answer you directly.</span><span class="pt">Somos uma equipe sênior que trabalha com IA. <em>Entregamos mais rápido, trabalhamos por resultados</em> e quem constrói seu sistema é quem atende você.</span></p></div>
 </div>
 </section>
 
 <section class="band" id="servicios" style="padding-top:0">
 <div class="wrap">
   <div class="svhead">
-    <h2><span class="es">Lo que hacemos</span><span class="en">What we do</span></h2>
-    <p class="lead" style="max-width:42ch"><span class="es">Empezamos por lo que más te urge, y desde ahí ordenamos el resto.</span><span class="en">We start with what's most urgent, and sort out the rest from there.</span></p>
+    <h2><span class="es">Lo que hacemos</span><span class="en">What we do</span><span class="pt">O que fazemos</span></h2>
+    <p class="lead" style="max-width:42ch"><span class="es">Empezamos por lo que más te urge, y desde ahí ordenamos el resto.</span><span class="en">We start with what's most urgent, and sort out the rest from there.</span><span class="pt">Começamos pelo que é mais urgente para você e, a partir daí, organizamos o resto.</span></p>
   </div>
   <div class="rows">
+    <div class="srow" style="--c:#1b2f66">
+      <h3><span class="es">Consultoría</span><span class="en">Consulting</span><span class="pt">Consultoria</span></h3>
+      <div><p class="pain"><span class="es">¿Tenés que tomar una decisión de tecnología y no sabés por dónde empezar?</span><span class="en">Facing a technology decision and not sure where to start?</span><span class="pt">Precisa tomar uma decisão de tecnologia e não sabe por onde começar?</span></p><p><span class="es">Te asesoramos para elegir bien: qué sistema, qué nube, qué proveedor y en qué orden. Te dejamos una recomendación clara y, si querés, la llevamos a cabo nosotros.</span><span class="en">We help you choose well: which system, which cloud, which vendor and in what order. You get a clear recommendation and, if you want, we carry it out ourselves.</span><span class="pt">Ajudamos você a escolher bem: qual sistema, qual nuvem, qual fornecedor e em que ordem. Você recebe uma recomendação clara e, se quiser, nós mesmos a colocamos em prática.</span></p><div class="chips"><span><span class="es">Estrategia</span><span class="en">Strategy</span><span class="pt">Estratégia</span></span><span><span class="es">Arquitectura</span><span class="en">Architecture</span><span class="pt">Arquitetura</span></span><span><span class="es">Elección de proveedores</span><span class="en">Vendor selection</span><span class="pt">Escolha de fornecedores</span></span></div></div>
+    </div>
     <div class="srow" style="--c:#2f6bff">
-      <h3><span class="es">Nube e infraestructura</span><span class="en">Cloud and infrastructure</span></h3>
-      <div><p class="pain"><span class="es">¿Tu servidor vive en un armario y nadie sabe si los respaldos funcionan?</span><span class="en">Is your server living in a closet, with nobody sure the backups work?</span></p><p><span class="es">Lo pasamos a la nube que elijas, con respaldos probados y todo bajo control.</span><span class="en">We move it to the cloud you choose, with tested backups and everything under control.</span></p><div class="chips"><span>AWS</span><span>Google Cloud</span><span>Azure</span></div></div>
+      <h3><span class="es">Nube e infraestructura</span><span class="en">Cloud and infrastructure</span><span class="pt">Nuvem e infraestrutura</span></h3>
+      <div><p class="pain"><span class="es">¿Tu servidor vive en un armario y nadie sabe si los respaldos funcionan?</span><span class="en">Is your server living in a closet, with nobody sure the backups work?</span><span class="pt">Seu servidor fica num armário e ninguém sabe se os backups funcionam?</span></p><p><span class="es">Lo pasamos a la nube que elijas, con respaldos probados y todo bajo control.</span><span class="en">We move it to the cloud you choose, with tested backups and everything under control.</span><span class="pt">Levamos tudo para a nuvem que você escolher, com backups testados e tudo sob controle.</span></p><div class="chips"><span>AWS</span><span>Google Cloud</span><span>Azure</span></div></div>
     </div>
     <div class="srow" style="--c:#ff5a3c">
-      <h3><span class="es">Software a medida</span><span class="en">Custom software</span></h3>
-      <div><p class="pain"><span class="es">¿Seguís con planillas, o con un sistema que no hace lo que necesitás?</span><span class="en">Still running on spreadsheets, or on a system that doesn't do what you need?</span></p><p><span class="es">Hacemos la aplicación web o móvil que te falta, con módulos ya probados para entregarla rápido y que crezca sin rehacerla.</span><span class="en">We build the web or mobile app you're missing, from proven modules, so it ships fast and grows without a rewrite.</span></p><div class="chips"><span>Web</span><span><span class="es">Móvil</span><span class="en">Mobile</span></span><span><span class="es">Integraciones</span><span class="en">Integrations</span></span></div></div>
+      <h3><span class="es">Software a medida</span><span class="en">Custom software</span><span class="pt">Software sob medida</span></h3>
+      <div><p class="pain"><span class="es">¿Seguís con planillas, o con un sistema que no hace lo que necesitás?</span><span class="en">Still running on spreadsheets, or on a system that doesn't do what you need?</span><span class="pt">Ainda usa planilhas, ou um sistema que não faz o que você precisa?</span></p><p><span class="es">Hacemos la aplicación web o móvil que te falta, con módulos ya probados para entregarla rápido y que crezca sin rehacerla.</span><span class="en">We build the web or mobile app you're missing, from proven modules, so it ships fast and grows without a rewrite.</span><span class="pt">Criamos o aplicativo web ou móvel que falta, com módulos já testados para entregar rápido e crescer sem refazer.</span></p><div class="chips"><span>Web</span><span><span class="es">Móvil</span><span class="en">Mobile</span><span class="pt">Móvel</span></span><span><span class="es">Integraciones</span><span class="en">Integrations</span><span class="pt">Integrações</span></span></div></div>
     </div>
     <div class="srow" style="--c:#0e8fb3">
-      <h3><span class="es">IA para tu equipo</span><span class="en">AI for your team</span></h3>
-      <div><p class="pain"><span class="es">¿Tu equipo contesta todos los días las mismas preguntas?</span><span class="en">Does your team answer the same questions every day?</span></p><p><span class="es">Un asistente que responde con los datos de tu empresa, a clientes o a tu propio equipo, para que la gente se dedique a lo que importa.</span><span class="en">An assistant that answers from your company's own data, for customers or your own staff, so people can focus on what matters.</span></p><div class="chips"><span><span class="es">Atención al cliente</span><span class="en">Customer service</span></span><span><span class="es">Capacitación</span><span class="en">Training</span></span><span><span class="es">Consultas internas</span><span class="en">Internal questions</span></span></div></div>
+      <h3><span class="es">IA para tu equipo</span><span class="en">AI for your team</span><span class="pt">IA para sua equipe</span></h3>
+      <div><p class="pain"><span class="es">¿Tu equipo contesta todos los días las mismas preguntas?</span><span class="en">Does your team answer the same questions every day?</span><span class="pt">Sua equipe responde todos os dias às mesmas perguntas?</span></p><p><span class="es">Un asistente que responde con los datos de tu empresa, a clientes o a tu propio equipo, para que la gente se dedique a lo que importa.</span><span class="en">An assistant that answers from your company's own data, for customers or your own staff, so people can focus on what matters.</span><span class="pt">Um assistente que responde com os dados da sua empresa, para clientes ou para a sua própria equipe, para que as pessoas se dediquem ao que importa.</span></p><div class="chips"><span><span class="es">Atención al cliente</span><span class="en">Customer service</span><span class="pt">Atendimento ao cliente</span></span><span><span class="es">Capacitación</span><span class="en">Training</span><span class="pt">Treinamento</span></span><span><span class="es">Consultas internas</span><span class="en">Internal questions</span><span class="pt">Consultas internas</span></span></div></div>
     </div>
     <div class="srow" style="--c:#3b3f4a">
-      <h3><span class="es">Modernizar sistemas</span><span class="en">Modernize systems</span></h3>
-      <div><p class="pain"><span class="es">¿Tenés un sistema viejo que nadie se anima a tocar?</span><span class="en">Do you have an old system nobody dares to touch?</span></p><p><span class="es">Ordenamos los datos, conectamos lo que no se habla y lo reemplazamos de a partes, sin frenar tu operación.</span><span class="en">We clean up the data, connect what doesn't talk, and replace it piece by piece, without stopping your operations.</span></p><div class="chips"><span><span class="es">Datos</span><span class="en">Data</span></span><span>APIs</span><span><span class="es">Por etapas</span><span class="en">In stages</span></span></div></div>
+      <h3><span class="es">Modernizar sistemas</span><span class="en">Modernize systems</span><span class="pt">Modernizar sistemas</span></h3>
+      <div><p class="pain"><span class="es">¿Tenés un sistema viejo que nadie se anima a tocar?</span><span class="en">Do you have an old system nobody dares to touch?</span><span class="pt">Tem um sistema antigo que ninguém se atreve a mexer?</span></p><p><span class="es">Ordenamos los datos, conectamos lo que no se habla y lo reemplazamos de a partes, sin frenar tu operación.</span><span class="en">We clean up the data, connect what doesn't talk, and replace it piece by piece, without stopping your operations.</span><span class="pt">Organizamos os dados, conectamos o que não se comunica e substituímos por partes, sem parar sua operação.</span></p><div class="chips"><span><span class="es">Datos</span><span class="en">Data</span><span class="pt">Dados</span></span><span>APIs</span><span><span class="es">Por etapas</span><span class="en">In stages</span><span class="pt">Por etapas</span></span></div></div>
     </div>
   </div>
 </div>
@@ -376,47 +381,47 @@ footer .meta{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 
 <section class="band offer" id="oferta" style="padding-top:0">
 <div class="wrap">
   <div class="txt">
-    <span class="kick"><span class="es">Por dónde empezar</span><span class="en">Where to start</span></span>
-    <h2><span class="es">Un diagnóstico que termina en un <span class="grad">plan claro.</span></span><span class="en">An assessment that ends in a <span class="grad">clear plan.</span></span></h2>
-    <p class="lead"><span class="es">En dos semanas revisamos tus servidores y sistemas, y te entregamos un plan de migración con plazos y presupuesto cerrado. Vos decidís si seguimos.</span><span class="en">In two weeks we review your servers and systems, and hand you a migration plan with timelines and a fixed quote. You decide whether we go ahead.</span></p>
-    <p class="small"><span class="es">Pensado para empresas que todavía tienen servidores en la oficina, o sistemas que ya no dan más.</span><span class="en">Built for companies that still run servers in the office, or systems that have reached their limit.</span></p>
+    <span class="kick"><span class="es">Por dónde empezar</span><span class="en">Where to start</span><span class="pt">Por onde começar</span></span>
+    <h2><span class="es">Un diagnóstico que termina en un <span class="grad">plan claro.</span></span><span class="en">An assessment that ends in a <span class="grad">clear plan.</span></span><span class="pt">Um diagnóstico que termina em um <span class="grad">plano claro.</span></span></h2>
+    <p class="lead"><span class="es">En dos semanas revisamos tus servidores y sistemas, y te entregamos un plan de migración con plazos y presupuesto cerrado. Vos decidís si seguimos.</span><span class="en">In two weeks we review your servers and systems, and hand you a migration plan with timelines and a fixed quote. You decide whether we go ahead.</span><span class="pt">Em duas semanas revisamos seus servidores e sistemas e entregamos um plano de migração com prazos e orçamento fechado. Você decide se seguimos.</span></p>
+    <p class="small"><span class="es">Pensado para empresas que todavía tienen servidores en la oficina, o sistemas que ya no dan más.</span><span class="en">Built for companies that still run servers in the office, or systems that have reached their limit.</span><span class="pt">Pensado para empresas que ainda têm servidores no escritório, ou sistemas que já chegaram ao limite.</span></p>
   </div>
   <div class="ticket">
     <div class="row">
-      <div><div class="k"><span class="es">Diagnóstico de nube</span><span class="en">Cloud assessment</span></div><div class="big"><span class="es">2 semanas</span><span class="en">2 weeks</span></div></div>
-      <div class="pr"><div class="k"><span class="es">Alcance</span><span class="en">Scope</span></div><div class="big grad"><span class="es">A medida</span><span class="en">Tailored</span></div><div class="k" style="margin-top:8px"><span class="es">Lo definimos en la primera charla</span><span class="en">Set on our first call</span></div></div>
+      <div><div class="k"><span class="es">Diagnóstico de nube</span><span class="en">Cloud assessment</span><span class="pt">Diagnóstico de nuvem</span></div><div class="big"><span class="es">2 semanas</span><span class="en">2 weeks</span><span class="pt">2 semanas</span></div></div>
+      <div class="pr"><div class="k"><span class="es">Alcance</span><span class="en">Scope</span><span class="pt">Escopo</span></div><div class="big grad"><span class="es">A medida</span><span class="en">Tailored</span><span class="pt">Sob medida</span></div><div class="k" style="margin-top:8px"><span class="es">Lo definimos en la primera charla</span><span class="en">Set on our first call</span><span class="pt">Definimos na primeira conversa</span></div></div>
     </div>
     <ul class="chk">
-      <li><span class="es">Inventario de servidores, bases de datos y aplicaciones</span><span class="en">Inventory of servers, databases and applications</span></li>
-      <li><span class="es">Riesgos actuales: respaldos, seguridad y puntos únicos de falla</span><span class="en">Current risks: backups, security and single points of failure</span></li>
-      <li><span class="es">Cuánto podés ahorrar al pasar a la nube</span><span class="en">How much you could save by moving to the cloud</span></li>
-      <li><span class="es">Plan de migración por etapas, con plazos claros</span><span class="en">Step-by-step migration plan, with clear timelines</span></li>
+      <li><span class="es">Inventario de servidores, bases de datos y aplicaciones</span><span class="en">Inventory of servers, databases and applications</span><span class="pt">Inventário de servidores, bancos de dados e aplicações</span></li>
+      <li><span class="es">Riesgos actuales: respaldos, seguridad y puntos únicos de falla</span><span class="en">Current risks: backups, security and single points of failure</span><span class="pt">Riscos atuais: backups, segurança e pontos únicos de falha</span></li>
+      <li><span class="es">Cuánto podés ahorrar al pasar a la nube</span><span class="en">How much you could save by moving to the cloud</span><span class="pt">Quanto você pode economizar ao migrar para a nuvem</span></li>
+      <li><span class="es">Plan de migración por etapas, con plazos claros</span><span class="en">Step-by-step migration plan, with clear timelines</span><span class="pt">Plano de migração por etapas, com prazos claros</span></li>
     </ul>
-    <a class="btn hot" data-wa href="https://wa.me/59899946874?text=Hola%20Viga%20Studio%2C%20quiero%20agendar%20una%20charla%20de%2030%20minutos." target="_blank" rel="noopener"><span class="es">Empezar con una charla</span><span class="en">Start with a call</span></a>
+    <a class="btn hot" data-wa href="https://wa.me/59899946874?text=Hola%20Viga%20Studio%2C%20quiero%20agendar%20una%20charla%20de%2030%20minutos." target="_blank" rel="noopener"><span class="es">Empezar con una charla</span><span class="en">Start with a call</span><span class="pt">Começar com uma conversa</span></a>
   </div>
 </div>
 </section>
 
 <section class="band process">
 <div class="wrap">
-  <span class="kick"><span class="es">Cómo trabajamos</span><span class="en">How we work</span></span>
-  <h2 style="margin-top:20px;max-width:16ch"><span class="es">Cuatro pasos. Cero sorpresas.</span><span class="en">Four steps. Zero surprises.</span></h2>
+  <span class="kick"><span class="es">Cómo trabajamos</span><span class="en">How we work</span><span class="pt">Como trabalhamos</span></span>
+  <h2 style="margin-top:20px;max-width:16ch"><span class="es">Cuatro pasos. Cero sorpresas.</span><span class="en">Four steps. Zero surprises.</span><span class="pt">Quatro passos. Zero surpresas.</span></h2>
   <ol class="steps">
-    <li><span class="when"><span class="es">Semanas 1 y 2</span><span class="en">Weeks 1 and 2</span></span><h3><span class="es">Diagnóstico</span><span class="en">Assessment</span></h3><p><span class="es">Entendemos cómo trabaja tu empresa y qué usa hoy.</span><span class="en">We learn how your business works and what it runs today.</span></p></li>
-    <li><span class="when"><span class="es">Al cerrar el diagnóstico</span><span class="en">When it ends</span></span><h3><span class="es">Plan por escrito</span><span class="en">Written plan</span></h3><p><span class="es">Alcance y plazos por escrito, sin letra chica.</span><span class="en">Scope and timelines in writing, no fine print.</span></p></li>
-    <li><span class="when"><span class="es">Según el plan</span><span class="en">As planned</span></span><h3><span class="es">Migración</span><span class="en">Migration</span></h3><p><span class="es">Movemos todo por etapas, sin frenar tu operación.</span><span class="en">We move everything in stages, without stopping your operations.</span></p></li>
-    <li><span class="when"><span class="es">Todos los meses</span><span class="en">Every month</span></span><h3><span class="es">Plan de cuidado</span><span class="en">Care plan</span></h3><p><span class="es">Lo mantenemos, lo cuidamos y lo mejoramos.</span><span class="en">We maintain it, look after it and improve it.</span></p></li>
+    <li><span class="when"><span class="es">Semanas 1 y 2</span><span class="en">Weeks 1 and 2</span><span class="pt">Semanas 1 e 2</span></span><h3><span class="es">Diagnóstico</span><span class="en">Assessment</span><span class="pt">Diagnóstico</span></h3><p><span class="es">Entendemos cómo trabaja tu empresa y qué usa hoy.</span><span class="en">We learn how your business works and what it runs today.</span><span class="pt">Entendemos como sua empresa trabalha e o que usa hoje.</span></p></li>
+    <li><span class="when"><span class="es">Al cerrar el diagnóstico</span><span class="en">When it ends</span><span class="pt">Ao fechar o diagnóstico</span></span><h3><span class="es">Plan por escrito</span><span class="en">Written plan</span><span class="pt">Plano por escrito</span></h3><p><span class="es">Alcance y plazos por escrito, sin letra chica.</span><span class="en">Scope and timelines in writing, no fine print.</span><span class="pt">Escopo e prazos por escrito, sem letras miúdas.</span></p></li>
+    <li><span class="when"><span class="es">Según el plan</span><span class="en">As planned</span><span class="pt">Conforme o plano</span></span><h3><span class="es">Migración</span><span class="en">Migration</span><span class="pt">Migração</span></h3><p><span class="es">Movemos todo por etapas, sin frenar tu operación.</span><span class="en">We move everything in stages, without stopping your operations.</span><span class="pt">Migramos tudo por etapas, sem parar sua operação.</span></p></li>
+    <li><span class="when"><span class="es">Todos los meses</span><span class="en">Every month</span><span class="pt">Todos os meses</span></span><h3><span class="es">Plan de cuidado</span><span class="en">Care plan</span><span class="pt">Plano de cuidado</span></h3><p><span class="es">Lo mantenemos, lo cuidamos y lo mejoramos.</span><span class="en">We maintain it, look after it and improve it.</span><span class="pt">Mantemos, cuidamos e melhoramos.</span></p></li>
   </ol>
   <div class="pilot">
     <div>
-      <h3><span class="es">Lo que dejamos por escrito antes de empezar.</span><span class="en">What we put in writing before we start.</span></h3>
+      <h3><span class="es">Lo que dejamos por escrito antes de empezar.</span><span class="en">What we put in writing before we start.</span><span class="pt">O que deixamos por escrito antes de começar.</span></h3>
       <ul class="chk">
-        <li><span class="es">Lo que acordamos es lo que se cumple.</span><span class="en">What we agree is what we deliver.</span></li>
-        <li><span class="es">Migración por etapas, sin frenar tu operación.</span><span class="en">Migration in stages, without stopping your operations.</span></li>
-        <li><span class="es">El diagnóstico y el plan son tuyos, sigas o no con nosotros.</span><span class="en">The assessment and the plan are yours, whether or not you continue with us.</span></li>
+        <li><span class="es">Lo que acordamos es lo que se cumple.</span><span class="en">What we agree is what we deliver.</span><span class="pt">O que combinamos é o que cumprimos.</span></li>
+        <li><span class="es">Migración por etapas, sin frenar tu operación.</span><span class="en">Migration in stages, without stopping your operations.</span><span class="pt">Migração por etapas, sem parar sua operação.</span></li>
+        <li><span class="es">El diagnóstico y el plan son tuyos, sigas o no con nosotros.</span><span class="en">The assessment and the plan are yours, whether or not you continue with us.</span><span class="pt">O diagnóstico e o plano são seus, continuando conosco ou não.</span></li>
       </ul>
     </div>
-    <a class="btn hot" data-wa href="https://wa.me/59899946874?text=Hola%20Viga%20Studio%2C%20quiero%20agendar%20una%20charla%20de%2030%20minutos." target="_blank" rel="noopener"><span class="es">Charla gratis de 30 min</span><span class="en">Free 30-min call</span></a>
+    <a class="btn hot" data-wa href="https://wa.me/59899946874?text=Hola%20Viga%20Studio%2C%20quiero%20agendar%20una%20charla%20de%2030%20minutos." target="_blank" rel="noopener"><span class="es">Charla gratis de 30 min</span><span class="en">Free 30-min call</span><span class="pt">Conversa grátis de 30 min</span></a>
   </div>
 </div>
 </section>
@@ -424,72 +429,72 @@ footer .meta{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 
 <section class="band plan" id="abono" style="padding-top:0">
 <div class="wrap box">
   <div class="txt">
-    <span class="kick"><span class="es">Plan de cuidado</span><span class="en">Care plan</span></span>
-    <h2><span class="es">Después de la migración, nos quedamos.</span><span class="en">After the migration, we stay.</span></h2>
-    <p class="lead" style="color:#c3cad6"><span class="es">Un plan mensual para que todo siga funcionando, alguien que conoce tu sistema y te atiende directo, y un panel que te muestra cómo está, en palabras claras.</span><span class="en">A monthly plan to keep everything running, someone who knows your system and answers you directly, and a dashboard that shows how it's doing in plain words.</span></p>
+    <span class="kick"><span class="es">Plan de cuidado</span><span class="en">Care plan</span><span class="pt">Plano de cuidado</span></span>
+    <h2><span class="es">Después de la migración, nos quedamos.</span><span class="en">After the migration, we stay.</span><span class="pt">Depois da migração, ficamos com você.</span></h2>
+    <p class="lead" style="color:#c3cad6"><span class="es">Un plan mensual para que todo siga funcionando, alguien que conoce tu sistema y te atiende directo, y un panel que te muestra cómo está, en palabras claras.</span><span class="en">A monthly plan to keep everything running, someone who knows your system and answers you directly, and a dashboard that shows how it's doing in plain words.</span><span class="pt">Um plano mensal para que tudo continue funcionando, alguém que conhece seu sistema e atende você diretamente, e um painel que mostra como está, em palavras claras.</span></p>
     <ul class="chk">
-      <li><span class="es">Monitoreo y alertas</span><span class="en">Monitoring and alerts</span></li>
-      <li><span class="es">Respaldos y pruebas de recuperación</span><span class="en">Backups and recovery tests</span></li>
-      <li><span class="es">Revisión mensual para que la nube no gaste de más</span><span class="en">Monthly review so the cloud doesn't overspend</span></li>
-      <li><span class="es">Actualizaciones y parches de seguridad</span><span class="en">Updates and security patches</span></li>
-      <li><span class="es">Soporte con quien construyó el sistema</span><span class="en">Support from the people who built it</span></li>
+      <li><span class="es">Monitoreo y alertas</span><span class="en">Monitoring and alerts</span><span class="pt">Monitoramento e alertas</span></li>
+      <li><span class="es">Respaldos y pruebas de recuperación</span><span class="en">Backups and recovery tests</span><span class="pt">Backups e testes de recuperação</span></li>
+      <li><span class="es">Revisión mensual para que la nube no gaste de más</span><span class="en">Monthly review so the cloud doesn't overspend</span><span class="pt">Revisão mensal para a nuvem não gastar demais</span></li>
+      <li><span class="es">Actualizaciones y parches de seguridad</span><span class="en">Updates and security patches</span><span class="pt">Atualizações e correções de segurança</span></li>
+      <li><span class="es">Soporte con quien construyó el sistema</span><span class="en">Support from the people who built it</span><span class="pt">Suporte com quem construiu o sistema</span></li>
     </ul>
   </div>
   <div class="dash">
-    <div class="top"><b><span class="es">Panel de tu nube</span><span class="en">Your cloud dashboard</span></b><span class="ex"><span class="es">Ejemplo ilustrativo</span><span class="en">Illustrative example</span></span></div>
-    <div class="mrow"><div class="lbl"><span><span class="es">Migración</span><span class="en">Migration</span></span><b><span class="es">4 de 6 servidores</span><span class="en">4 of 6 servers</span></b></div><div class="bar"><i></i></div></div>
+    <div class="top"><b><span class="es">Panel de tu nube</span><span class="en">Your cloud dashboard</span><span class="pt">Painel da sua nuvem</span></b><span class="ex"><span class="es">Ejemplo ilustrativo</span><span class="en">Illustrative example</span><span class="pt">Exemplo ilustrativo</span></span></div>
+    <div class="mrow"><div class="lbl"><span><span class="es">Migración</span><span class="en">Migration</span><span class="pt">Migração</span></span><b><span class="es">4 de 6 servidores</span><span class="en">4 of 6 servers</span><span class="pt">4 de 6 servidores</span></b></div><div class="bar"><i></i></div></div>
     <svg class="spark" viewBox="0 0 400 70" preserveAspectRatio="none" aria-hidden="true">
       <defs><linearGradient id="sg" x1="0" x2="1"><stop offset="0" stop-color="#38d6ff"/><stop offset=".55" stop-color="#2f6bff"/><stop offset="1" stop-color="#ff5a3c"/></linearGradient><linearGradient id="sf" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f6bff" stop-opacity=".35"/><stop offset="1" stop-color="#2f6bff" stop-opacity="0"/></linearGradient></defs>
       <path d="M0 52 C30 48 50 40 80 42 S130 30 160 32 220 18 250 22 310 12 340 14 380 8 400 10 V70 H0Z" fill="url(#sf)"/>
       <path d="M0 52 C30 48 50 40 80 42 S130 30 160 32 220 18 250 22 310 12 340 14 380 8 400 10" fill="none" stroke="url(#sg)" stroke-width="3"/>
     </svg>
     <div class="tiles">
-      <div class="tile"><span class="k"><span class="es">Estado</span><span class="en">Status</span></span><span class="v"><span class="live"></span><span class="es">En línea</span><span class="en">Online</span></span></div>
-      <div class="tile"><span class="k"><span class="es">Último respaldo</span><span class="en">Last backup</span></span><span class="v"><span class="es">03:00</span><span class="en">3:00 AM</span></span></div>
-      <div class="tile"><span class="k"><span class="es">Costo del mes</span><span class="en">Monthly cost</span></span><span class="v"><span class="es">A la baja</span><span class="en">Lower</span></span></div>
+      <div class="tile"><span class="k"><span class="es">Estado</span><span class="en">Status</span><span class="pt">Status</span></span><span class="v"><span class="live"></span><span class="es">En línea</span><span class="en">Online</span><span class="pt">Online</span></span></div>
+      <div class="tile"><span class="k"><span class="es">Último respaldo</span><span class="en">Last backup</span><span class="pt">Último backup</span></span><span class="v"><span class="es">03:00</span><span class="en">3:00 AM</span><span class="pt">03:00</span></span></div>
+      <div class="tile"><span class="k"><span class="es">Costo del mes</span><span class="en">Monthly cost</span><span class="pt">Custo do mês</span></span><span class="v"><span class="es">A la baja</span><span class="en">Lower</span><span class="pt">Em queda</span></span></div>
     </div>
     <div class="events">
-      <div><span><span class="es">Disco al 85 %, ampliado</span><span class="en">Disk at 85%, expanded</span></span><span><span class="es">Resuelto</span><span class="en">Resolved</span></span></div>
-      <div><span><span class="es">Prueba de recuperación</span><span class="en">Restore test</span></span><span><span class="es">Aprobada</span><span class="en">Passed</span></span></div>
+      <div><span><span class="es">Disco al 85 %, ampliado</span><span class="en">Disk at 85%, expanded</span><span class="pt">Disco em 85 %, ampliado</span></span><span><span class="es">Resuelto</span><span class="en">Resolved</span><span class="pt">Resolvido</span></span></div>
+      <div><span><span class="es">Prueba de recuperación</span><span class="en">Restore test</span><span class="pt">Teste de recuperação</span></span><span><span class="es">Aprobada</span><span class="en">Passed</span><span class="pt">Aprovado</span></span></div>
     </div>
   </div>
 </section>
 
 <section class="band team" id="equipo" style="padding-top:0">
 <div class="wrap">
-  <span class="kick"><span class="es">Equipo</span><span class="en">Team</span></span>
-  <h2 style="margin-top:20px;max-width:18ch"><span class="es">Quien construye tu sistema es quien te atiende.</span><span class="en">The people who build your system are the ones who answer you.</span></h2>
+  <span class="kick"><span class="es">Equipo</span><span class="en">Team</span><span class="pt">Equipe</span></span>
+  <h2 style="margin-top:20px;max-width:18ch"><span class="es">Quien construye tu sistema es quien te atiende.</span><span class="en">The people who build your system are the ones who answer you.</span><span class="pt">Quem constrói seu sistema é quem atende você.</span></h2>
   <div class="people">
     <article>
       <div class="ava" style="--g:linear-gradient(135deg,#38d6ff,#2f6bff)"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5"/></svg></div>
-      <div><h3><span class="es">Socio de software</span><span class="en">Software partner</span></h3><p class="role"><span class="es">Desarrollo a medida · Web y móvil · Integraciones</span><span class="en">Custom development · Web and mobile · Integrations</span></p>
-      <p><span class="es">Diseña y construye las aplicaciones, y se ocupa de que se puedan mantener y crecer.</span><span class="en">Designs and builds the applications, and makes sure they can be maintained and grow.</span></p></div>
+      <div><h3><span class="es">Socio de software</span><span class="en">Software partner</span><span class="pt">Sócio de software</span></h3><p class="role"><span class="es">Desarrollo a medida · Web y móvil · Integraciones</span><span class="en">Custom development · Web and mobile · Integrations</span><span class="pt">Desenvolvimento sob medida · Web e móvel · Integrações</span></p>
+      <p><span class="es">Diseña y construye las aplicaciones, y se ocupa de que se puedan mantener y crecer.</span><span class="en">Designs and builds the applications, and makes sure they can be maintained and grow.</span><span class="pt">Projeta e constrói os aplicativos, e garante que possam ser mantidos e crescer.</span></p></div>
     </article>
     <article>
       <div class="ava" style="--g:linear-gradient(135deg,#2f6bff,#ff5a3c)"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 18h10a4 4 0 0 0 .5-7.97A6 6 0 0 0 6.1 9.6 4.2 4.2 0 0 0 7 18z"/></svg></div>
-      <div><h3><span class="es">Socio de nube</span><span class="en">Cloud partner</span></h3><p class="role">AWS · Google Cloud · Azure</p>
-      <p><span class="es">Planifica las migraciones, cuida la infraestructura y atiende el soporte del plan de cuidado.</span><span class="en">Plans the migrations, looks after the infrastructure and handles care-plan support.</span></p></div>
+      <div><h3><span class="es">Socio de nube</span><span class="en">Cloud partner</span><span class="pt">Sócio de nuvem</span></h3><p class="role">AWS · Google Cloud · Azure</p>
+      <p><span class="es">Planifica las migraciones, cuida la infraestructura y atiende el soporte del plan de cuidado.</span><span class="en">Plans the migrations, looks after the infrastructure and handles care-plan support.</span><span class="pt">Planeja as migrações, cuida da infraestrutura e atende o suporte do plano de cuidado.</span></p></div>
     </article>
     <article>
       <div class="ava" style="--g:linear-gradient(135deg,#ff5a3c,#ffb199)"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h12v9H9l-5 4z"/><path d="M16 9h4v9l-3-2h-6v-1"/></svg></div>
-      <div><h3><span class="es">Socio comercial</span><span class="en">Business partner</span></h3><p class="role"><span class="es">Relación con clientes · Propuestas · Seguimiento</span><span class="en">Client relations · Proposals · Follow-up</span></p>
-      <p><span class="es">Es tu punto de contacto: entiende lo que necesitás, arma la propuesta y te acompaña en cada etapa.</span><span class="en">Your point of contact: understands what you need, puts the proposal together and stays with you at every stage.</span></p></div>
+      <div><h3><span class="es">Socio comercial</span><span class="en">Business partner</span><span class="pt">Sócio comercial</span></h3><p class="role"><span class="es">Relación con clientes · Propuestas · Seguimiento</span><span class="en">Client relations · Proposals · Follow-up</span><span class="pt">Relacionamento com clientes · Propostas · Acompanhamento</span></p>
+      <p><span class="es">Es tu punto de contacto: entiende lo que necesitás, arma la propuesta y te acompaña en cada etapa.</span><span class="en">Your point of contact: understands what you need, puts the proposal together and stays with you at every stage.</span><span class="pt">É o seu ponto de contato: entende o que você precisa, monta a proposta e acompanha você em cada etapa.</span></p></div>
     </article>
   </div>
-  <p class="small" style="margin-top:18px"><span class="es">Prueba de concepto: nombres, fotos y LinkedIn por completar.</span><span class="en">Proof of concept: names, photos and LinkedIn to be added.</span></p>
+  <p class="small" style="margin-top:18px"><span class="es">Prueba de concepto: nombres, fotos y LinkedIn por completar.</span><span class="en">Proof of concept: names, photos and LinkedIn to be added.</span><span class="pt">Prova de conceito: nomes, fotos e LinkedIn a completar.</span></p>
 </div>
 </section>
 
 <section class="band" style="padding-top:0">
 <div class="wrap">
-  <span class="kick"><span class="es">Rubros</span><span class="en">Sectors</span></span>
-  <h2 style="margin-top:20px"><span class="es">Pensado para las empresas que mueven el país.</span><span class="en">Built for the companies that keep the country moving.</span></h2>
+  <span class="kick"><span class="es">Rubros</span><span class="en">Sectors</span><span class="pt">Setores</span></span>
+  <h2 style="margin-top:20px"><span class="es">Pensado para empresas que no pueden frenar.</span><span class="en">Built for companies that can't afford to stop.</span><span class="pt">Pensado para empresas que não podem parar.</span></h2>
   <div class="sect">
-    <span><span class="es">Agro</span><span class="en">Agribusiness</span></span>
-    <span><span class="es">Logística</span><span class="en">Logistics</span></span>
-    <span><span class="es">Salud privada</span><span class="en">Private healthcare</span></span>
-    <span><span class="es">Comercio</span><span class="en">Retail</span></span>
-    <span><span class="es">Distribución</span><span class="en">Distribution</span></span>
+    <span><span class="es">Agro</span><span class="en">Agribusiness</span><span class="pt">Agronegócio</span></span>
+    <span><span class="es">Logística</span><span class="en">Logistics</span><span class="pt">Logística</span></span>
+    <span><span class="es">Salud privada</span><span class="en">Private healthcare</span><span class="pt">Saúde privada</span></span>
+    <span><span class="es">Comercio</span><span class="en">Retail</span><span class="pt">Comércio</span></span>
+    <span><span class="es">Distribución</span><span class="en">Distribution</span><span class="pt">Distribuição</span></span>
   </div>
 </div>
 </section>
@@ -497,29 +502,30 @@ footer .meta{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 
 <section class="band faq" id="preguntas">
 <div class="wrap">
   <div style="display:grid;gap:20px;align-content:start">
-    <span class="kick"><span class="es">Preguntas frecuentes</span><span class="en">FAQ</span></span>
-    <h2><span class="es">Lo que suelen preguntarnos.</span><span class="en">What people usually ask.</span></h2>
+    <span class="kick"><span class="es">Preguntas frecuentes</span><span class="en">FAQ</span><span class="pt">Perguntas frequentes</span></span>
+    <h2><span class="es">Lo que suelen preguntarnos.</span><span class="en">What people usually ask.</span><span class="pt">O que costumam nos perguntar.</span></h2>
   </div>
   <div>
-    <details><summary><span class="es">¿Qué nube conviene: AWS, Google Cloud o Azure?</span><span class="en">Which cloud is best: AWS, Google Cloud or Azure?</span></summary><p><span class="es">Depende de lo que ya usás. Si tu empresa trabaja con Microsoft 365, Azure suele encajar mejor; si no, comparamos costos en el diagnóstico y te recomendamos una con números.</span><span class="en">It depends on what you already use. If your company runs on Microsoft 365, Azure often fits best; otherwise we compare costs in the assessment and recommend one with numbers.</span></p></details>
-    <details><summary><span class="es">¿Por qué empezar con un diagnóstico?</span><span class="en">Why start with an assessment?</span></summary><p><span class="es">Porque sin conocer tu sistema, cualquier presupuesto es una apuesta. Con el diagnóstico te damos un plan con plazos y presupuesto que no cambian.</span><span class="en">Because without knowing your system, any quote is a guess. The assessment lets us give you a plan with timelines and a quote that don't change.</span></p></details>
-    <details><summary><span class="es">¿Mi operación se frena durante la migración?</span><span class="en">Will my operations stop during the migration?</span></summary><p><span class="es">La migración se planifica por etapas, y los cortes se hacen en horarios acordados con vos para que el trabajo diario siga.</span><span class="en">The migration is planned in stages, and any cutover happens at times agreed with you, so daily work goes on.</span></p></details>
-    <details><summary><span class="es">¿Pueden mantener un sistema que hizo otro proveedor?</span><span class="en">Can you maintain a system another vendor built?</span></summary><p><span class="es">Sí. Primero lo revisamos en el diagnóstico, y después lo sumamos al plan de cuidado o te proponemos cómo modernizarlo.</span><span class="en">Yes. We review it first in the assessment, then add it to the care plan or propose how to modernize it.</span></p></details>
-    <details><summary><span class="es">¿Qué pasa con mis datos?</span><span class="en">What happens to my data?</span></summary><p><span class="es">Siguen siendo tuyos, en una cuenta de nube a nombre de tu empresa. Si algún día dejamos de trabajar juntos, todo queda en tu poder.</span><span class="en">They stay yours, in a cloud account in your company's name. If we ever stop working together, everything stays with you.</span></p></details>
+    <details><summary><span class="es">¿Qué nube conviene: AWS, Google Cloud o Azure?</span><span class="en">Which cloud is best: AWS, Google Cloud or Azure?</span><span class="pt">Qual nuvem convém: AWS, Google Cloud ou Azure?</span></summary><p><span class="es">Depende de lo que ya usás. Si tu empresa trabaja con Microsoft 365, Azure suele encajar mejor; si no, comparamos costos en el diagnóstico y te recomendamos una con números.</span><span class="en">It depends on what you already use. If your company runs on Microsoft 365, Azure often fits best; otherwise we compare costs in the assessment and recommend one with numbers.</span><span class="pt">Depende do que você já usa. Se sua empresa trabalha com Microsoft 365, o Azure costuma encaixar melhor; se não, comparamos custos no diagnóstico e recomendamos uma com números.</span></p></details>
+    <details><summary><span class="es">¿Por qué empezar con un diagnóstico?</span><span class="en">Why start with an assessment?</span><span class="pt">Por que começar com um diagnóstico?</span></summary><p><span class="es">Porque sin conocer tu sistema, cualquier presupuesto es una apuesta. Con el diagnóstico te damos un plan con plazos y presupuesto que no cambian.</span><span class="en">Because without knowing your system, any quote is a guess. The assessment lets us give you a plan with timelines and a quote that don't change.</span><span class="pt">Porque, sem conhecer seu sistema, qualquer orçamento é uma aposta. Com o diagnóstico damos um plano com prazos e orçamento que não mudam.</span></p></details>
+    <details><summary><span class="es">¿Mi operación se frena durante la migración?</span><span class="en">Will my operations stop during the migration?</span><span class="pt">Minha operação para durante a migração?</span></summary><p><span class="es">La migración se planifica por etapas, y los cortes se hacen en horarios acordados con vos para que el trabajo diario siga.</span><span class="en">The migration is planned in stages, and any cutover happens at times agreed with you, so daily work goes on.</span><span class="pt">A migração é planejada por etapas, e as interrupções acontecem em horários combinados com você, para que o trabalho do dia a dia continue.</span></p></details>
+    <details><summary><span class="es">¿Pueden mantener un sistema que hizo otro proveedor?</span><span class="en">Can you maintain a system another vendor built?</span><span class="pt">Vocês podem manter um sistema feito por outro fornecedor?</span></summary><p><span class="es">Sí. Primero lo revisamos en el diagnóstico, y después lo sumamos al plan de cuidado o te proponemos cómo modernizarlo.</span><span class="en">Yes. We review it first in the assessment, then add it to the care plan or propose how to modernize it.</span><span class="pt">Sim. Primeiro o revisamos no diagnóstico e depois o incluímos no plano de cuidado ou propomos como modernizá-lo.</span></p></details>
+    <details><summary><span class="es">¿Qué pasa con mis datos?</span><span class="en">What happens to my data?</span><span class="pt">O que acontece com meus dados?</span></summary><p><span class="es">Siguen siendo tuyos, en una cuenta de nube a nombre de tu empresa. Si algún día dejamos de trabajar juntos, todo queda en tu poder.</span><span class="en">They stay yours, in a cloud account in your company's name. If we ever stop working together, everything stays with you.</span><span class="pt">Continuam sendo seus, em uma conta de nuvem no nome da sua empresa. Se um dia deixarmos de trabalhar juntos, tudo fica com você.</span></p></details>
   </div>
 </div>
 </section>
 
 <section class="band contact" id="contacto">
 <div class="wrap">
-  <div class="big"><span class="es">¿Hablamos<span class="grad">?</span></span><span class="en">Let's talk<span class="grad">.</span></span></div>
+  <div class="big"><span class="es">¿Hablamos<span class="grad">?</span></span><span class="en">Let's talk<span class="grad">.</span></span><span class="pt">Vamos falar<span class="grad">?</span></span></div>
   <div class="grid">
-    <div style="display:grid;gap:26px"><p class="lead" style="color:#c3cad6"><span class="es">Contanos qué tiene tu empresa hoy. Una charla de 30 minutos, sin compromiso, y te decimos si el diagnóstico tiene sentido para vos.</span><span class="en">Tell us what your business runs today. A 30-minute call, no strings attached, and we'll tell you whether the assessment makes sense for you.</span></p>
-    <div class="cta" style="margin:0"><a class="btn wa" data-wa href="https://wa.me/59899946874?text=Hola%20Viga%20Studio%2C%20quiero%20agendar%20una%20charla%20de%2030%20minutos." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l2 1c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg><span class="es">Escribinos por WhatsApp</span><span class="en">Message us on WhatsApp</span></a></div><p class="wanum"><span class="es">o llamanos al</span><span class="en">or call us at</span> <a href="tel:+59899946874">+598 99 946 874</a></p></div>
+    <div style="display:grid;gap:26px"><p class="lead" style="color:#c3cad6"><span class="es">Contanos qué tiene tu empresa hoy. Una charla de 30 minutos, sin compromiso, y te decimos si el diagnóstico tiene sentido para vos.</span><span class="en">Tell us what your business runs today. A 30-minute call, no strings attached, and we'll tell you whether the assessment makes sense for you.</span><span class="pt">Conte o que sua empresa usa hoje. Uma conversa de 30 minutos, sem compromisso, e dizemos se o diagnóstico faz sentido para você.</span></p>
+    <div class="cta" style="margin:0"><a class="btn wa" data-wa href="https://wa.me/59899946874?text=Hola%20Viga%20Studio%2C%20quiero%20agendar%20una%20charla%20de%2030%20minutos." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l2 1c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg><span class="es">Escribinos por WhatsApp</span><span class="en">Message us on WhatsApp</span><span class="pt">Fale conosco pelo WhatsApp</span></a></div><p class="wanum"><span class="es">o llamanos al</span><span class="en">or call us at</span><span class="pt">ou ligue para</span> <a href="tel:+59899946874">+598 99 946 874</a></p></div>
     <div class="ccard">
-      <a href="mailto:jcmouy@gmail.com"><span><small><span class="es">Correo</span><span class="en">Email</span></small><b>jcmouy@gmail.com</b></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></a>
+      <a href="mailto:jcmouy@gmail.com"><span><small><span class="es">Correo</span><span class="en">Email</span><span class="pt">E-mail</span></small><b>jcmouy@gmail.com</b></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></a>
       
-      <div><span><small><span class="es">Dónde trabajamos</span><span class="en">Where we work</span></small><b><span class="es">Paraguay y Uruguay, en persona y a distancia</span><span class="en">Paraguay and Uruguay, on site and remote</span></b></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></div>
+      <a href="tel:+59899946874"><span><small><svg class="flag" viewBox="0 0 27 18" aria-hidden="true"><rect width="27" height="18" fill="#fff"/><g fill="#0038a8"><rect y="2" width="27" height="2"/><rect y="6" width="27" height="2"/><rect y="10" width="27" height="2"/><rect y="14" width="27" height="2"/></g><rect width="13" height="10" fill="#fff"/><circle cx="6.5" cy="5" r="3.2" fill="#fcd116" stroke="#7b3f00" stroke-width=".4"/></svg><span class="es">Oficina en Uruguay</span><span class="en">Office in Uruguay</span><span class="pt">Escritório no Uruguai</span></small><b>+598 99 946 874</b></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.3 1.8.6 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.5 2.7.6a2 2 0 0 1 1.7 2z"/></svg></a>
+      <div data-office="py"><span><small><svg class="flag" viewBox="0 0 27 18" aria-hidden="true"><rect width="27" height="6" fill="#d52b1e"/><rect y="6" width="27" height="6" fill="#fff"/><rect y="12" width="27" height="6" fill="#0038a8"/><circle cx="13.5" cy="9" r="2.2" fill="none" stroke="#1d7a3a" stroke-width=".9"/></svg><span class="es">Oficina en Paraguay</span><span class="en">Office in Paraguay</span><span class="pt">Escritório no Paraguai</span></small><b class="soon"><span class="es">Teléfono próximamente</span><span class="en">Phone coming soon</span><span class="pt">Telefone em breve</span></b></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.3 1.8.6 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.5 2.7.6a2 2 0 0 1 1.7 2z"/></svg></div>
     </div>
   </div>
 </div>
@@ -532,7 +538,7 @@ footer .meta{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 
 <footer>
   <div class="wrap">
     <div class="word">Viga Studio</div>
-    <div class="meta"><span><span class="es">Nube, software e IA para empresas</span><span class="en">Cloud, software and AI for companies</span></span><span><span class="es">Sitio de prueba de concepto · Paraguay · Uruguay</span><span class="en">Proof-of-concept site · Paraguay · Uruguay</span></span></div>
+    <div class="meta"><span><span class="es">Nube, software e IA para empresas</span><span class="en">Cloud, software and AI for companies</span><span class="pt">Nuvem, software e IA para empresas</span></span><span><span class="es">Sitio de prueba de concepto · Oficinas en Uruguay y Paraguay</span><span class="en">Proof-of-concept site · Offices in Uruguay and Paraguay</span><span class="pt">Site de prova de conceito · Escritórios no Uruguai e no Paraguai</span></span></div>
   </div>
 </footer>
 
@@ -541,20 +547,26 @@ footer .meta{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 
   const root = document.documentElement;
   const btn = document.getElementById('lang');
   const hdr = document.getElementById('hdr');
+  const L = {
+    es: { title: 'Viga Studio · Nube, software e IA', msg: 'Hola Viga Studio, quiero agendar una charla de 30 minutos.', tag: 'es' },
+    pt: { title: 'Viga Studio · Nuvem, software e IA', msg: 'Olá Viga Studio, quero agendar uma conversa de 30 minutos.', tag: 'pt-BR' },
+    en: { title: 'Viga Studio · Cloud, software and AI', msg: "Hi Viga Studio, I'd like to book a 30-minute call.", tag: 'en' }
+  };
   const set = (l) => {
-    root.classList.toggle('en', l === 'en');
-    root.lang = l;
-    btn.textContent = l === 'en' ? 'ES' : 'EN';
-    btn.setAttribute('aria-label', l === 'en' ? 'Cambiar a español' : 'Switch to English');
-    document.title = l === 'en' ? 'Viga Studio · Cloud, software and AI' : 'Viga Studio · Nube, software e IA';
-    const msg = l === 'en' ? "Hi Viga Studio, I'd like to book a 30-minute call." : 'Hola Viga Studio, quiero agendar una charla de 30 minutos.';
-    document.querySelectorAll('[data-wa]').forEach(a => { a.href = 'https://wa.me/59899946874?text=' + encodeURIComponent(msg); });
+    if (!L[l]) l = 'es';
+    root.setAttribute('data-l', l);
+    root.lang = L[l].tag;
+    if (btn.value !== l) btn.value = l;
+    document.title = L[l].title;
+    document.querySelectorAll('[data-wa]').forEach(a => { a.href = 'https://wa.me/59899946874?text=' + encodeURIComponent(L[l].msg); });
     try { localStorage.setItem('lang', l); } catch (e) {}
   };
-  let start = 'es';
-  try { start = localStorage.getItem('lang') || 'es'; } catch (e) {}
+  let start = '';
+  try { start = localStorage.getItem('lang') || ''; } catch (e) {}
+  if (!L[start]) { const nl = (navigator.language || 'es').slice(0, 2).toLowerCase(); start = L[nl] ? nl : 'es'; }
   set(start);
-  btn.addEventListener('click', () => set(root.classList.contains('en') ? 'es' : 'en'));
+  btn.addEventListener('change', () => set(btn.value));
+  btn.addEventListener('input', () => set(btn.value));
   const mb = document.getElementById('menu');
   const close = () => { hdr.classList.remove('open'); mb.setAttribute('aria-expanded', 'false'); };
   mb.addEventListener('click', () => { const o = hdr.classList.toggle('open'); mb.setAttribute('aria-expanded', String(o)); });
