@@ -59,7 +59,7 @@ nav{max-width:calc(1360px + 10vw);margin-inline:auto;display:flex;align-items:ce
 #menu{display:none;width:44px;height:44px;border-radius:999px;border:1px solid var(--line);background:rgb(255 255 255 / .05);cursor:pointer;flex-direction:column;align-items:center;justify-content:center;gap:6px}
 #menu span{display:block;width:18px;height:2px;background:var(--ink);border-radius:2px;transition:transform .2s}
 header.open #menu span:first-child{transform:translateY(4px) rotate(45deg)}header.open #menu span:last-child{transform:translateY(-4px) rotate(-45deg)}
-@media(max-width:1320px){#menu{display:flex}.links{display:none}header.open{background:#07080b;backdrop-filter:none;-webkit-backdrop-filter:none;border-color:var(--line)}header.open .links{display:flex;flex-direction:column;gap:0;position:absolute;top:72px;left:0;right:0;padding:8px max(5vw,16px) 20px;background:#07080b;border-bottom:1px solid var(--line)}header.open .links a{padding:14px 0;border-bottom:1px solid var(--line);font-size:18px;color:var(--ink)}header.open .links a:last-child{border-bottom:0}}
+@media(max-width:1180px){#menu{display:flex}.links{display:none}header.open{background:#07080b;backdrop-filter:none;-webkit-backdrop-filter:none;border-color:var(--line)}header.open .links{display:flex;flex-direction:column;gap:0;position:absolute;top:72px;left:0;right:0;padding:8px max(5vw,16px) 20px;background:#07080b;border-bottom:1px solid var(--line)}header.open .links a{padding:14px 0;border-bottom:1px solid var(--line);font-size:18px;color:var(--ink)}header.open .links a:last-child{border-bottom:0}}
 @media(max-width:600px){.navcta{display:none}}
 
 /* hero */
@@ -99,6 +99,7 @@ header.open #menu span:first-child{transform:translateY(4px) rotate(45deg)}heade
 @keyframes roll{to{transform:translateX(-50%)}}
 
 /* statement */
+.prod .box{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center;padding:clamp(28px,4vw,56px);border:1px solid var(--line);border-radius:28px;background:rgb(255 255 255 / .025)}.prod .txt{display:grid;gap:18px}.prod .side{display:grid;gap:22px;justify-items:start}.prod .tag{display:inline-flex;align-items:center;gap:10px;padding:7px 14px;border-radius:999px;border:1px solid var(--line);font-size:14px;color:var(--mute)}.prod .tag i{width:8px;height:8px;border-radius:50%;background:#38d6ff;box-shadow:0 0 12px #38d6ff}@media(max-width:900px){.prod .box{grid-template-columns:minmax(0,1fr)}}
 .state .wrap{display:block}.state .say{font:600 clamp(28px,4.2vw,58px)/1.12 Syne,sans-serif;letter-spacing:-.02em;max-width:22ch}
 .state .say em{font-style:normal;color:var(--dim)}
 .pillars{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:24px;overflow:hidden;margin-top:clamp(48px,6vw,80px)}
@@ -257,7 +258,6 @@ footer .meta{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 
     <a href="#oferta"><span class="es">Diagnóstico</span><span class="en">Assessment</span><span class="pt">Diagnóstico</span></a>
     <a href="#abono"><span class="es">Plan de cuidado</span><span class="en">Care plan</span><span class="pt">Plano de cuidado</span></a>
     <a href="#equipo"><span class="es">Equipo</span><span class="en">Team</span><span class="pt">Equipe</span></a>
-    <a href="#preguntas"><span class="es">Preguntas</span><span class="en">FAQ</span><span class="pt">Perguntas</span></a>
     <a href="#contacto"><span class="es">Contacto</span><span class="en">Contact</span><span class="pt">Contato</span></a>
   </div>
   <select id="lang" aria-label="Idioma · Language"><option value="es">ES</option><option value="pt">PT</option><option value="en">EN</option></select>
@@ -277,7 +277,7 @@ footer .meta{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 
     <h1><span><span class="es">Tecnología</span><span class="en">Technology</span><span class="pt">Tecnologia</span></span><span class="o"><span class="es">que trabaja</span><span class="en">that works</span><span class="pt">que trabalha</span></span><span class="g"><span class="es">para vos.</span><span class="en">for you.</span><span class="pt">por você.</span></span></h1>
     <div class="hrow">
       <div>
-        <p class="lead"><span class="es">Entendemos qué necesita tu empresa y armamos la solución: nube, sistemas e IA, con un solo equipo que la implementa y la mantiene funcionando. Con presupuesto cerrado y plazos por escrito.</span><span class="en">We work out what your business needs and put the solution together: cloud, systems and AI, with one team that implements it and keeps it running. With a fixed quote and timelines in writing.</span><span class="pt">Entendemos o que sua empresa precisa e montamos a solução: nuvem, sistemas e IA, com uma só equipe que a implementa e a mantém funcionando. Com orçamento fechado e prazos por escrito.</span></p>
+        <p class="lead"><span class="es">Entendemos tu negocio y armamos la solución: nube, sistemas e IA, con presupuesto cerrado y plazos por escrito.</span><span class="en">We understand your business and build the solution: cloud, systems and AI, with a fixed quote and timelines in writing.</span><span class="pt">Entendemos seu negócio e montamos a solução: nuvem, sistemas e IA, com orçamento fechado e prazos por escrito.</span></p>
         <div class="cta">
           <a class="btn hot" data-wa href="https://wa.me/59899946874?text=Hola%20Yvy%20Lab%2C%20quiero%20agendar%20una%20charla%20de%2030%20minutos." target="_blank" rel="noopener"><span class="es">Charla gratis de 30 min</span><span class="en">Free 30-min call</span><span class="pt">Conversa grátis de 30 min</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
           <a class="btn" href="#servicios"><span class="es">Ver servicios</span><span class="en">See services</span><span class="pt">Ver serviços</span></a>
@@ -344,7 +344,7 @@ footer .meta{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 
 <section class="band state">
 <div class="wrap">
   <div class="sl"><span class="kick"><span class="es">Quiénes somos</span><span class="en">Who we are</span><span class="pt">Quem somos</span></span>
-  <p class="say" style="margin-top:28px"><span class="es">Somos un laboratorio de tecnología: <em>hacemos soluciones a medida para tu empresa y creamos productos propios.</em> Primero entendemos el negocio, después elegimos la tecnología, y trabajamos con IA para entregar más rápido.</span><span class="en">We are a technology lab: <em>we build custom solutions for your business and create our own products.</em> We understand the business first, choose the technology second, and work with AI to deliver faster.</span><span class="pt">Somos um laboratório de tecnologia: <em>fazemos soluções sob medida para sua empresa e criamos produtos próprios.</em> Primeiro entendemos o negócio, depois escolhemos a tecnologia, e trabalhamos com IA para entregar mais rápido.</span></p></div>
+  <p class="say" style="margin-top:28px"><span class="es">Somos un laboratorio de tecnología: <span class="grad">hacemos soluciones a medida y creamos productos propios.</span></span><span class="en">We are a technology lab: <span class="grad">we build custom solutions and create our own products.</span></span><span class="pt">Somos um laboratório de tecnologia: <span class="grad">fazemos soluções sob medida e criamos produtos próprios.</span></span></p></div>
 </div>
 </section>
 
@@ -375,29 +375,6 @@ footer .meta{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 
       <h3><span class="es">Modernizar sistemas</span><span class="en">Modernize systems</span><span class="pt">Modernizar sistemas</span></h3>
       <div><p class="pain"><span class="es">¿Tenés un sistema viejo que nadie se anima a tocar?</span><span class="en">Do you have an old system nobody dares to touch?</span><span class="pt">Tem um sistema antigo que ninguém se atreve a mexer?</span></p><p><span class="es">Ordenamos los datos, conectamos lo que no se habla y lo reemplazamos de a partes, sin frenar tu operación.</span><span class="en">We clean up the data, connect what doesn't talk, and replace it piece by piece, without stopping your operations.</span><span class="pt">Organizamos os dados, conectamos o que não se comunica e substituímos por partes, sem parar sua operação.</span></p><div class="chips"><span><span class="es">Datos</span><span class="en">Data</span><span class="pt">Dados</span></span><span>APIs</span><span><span class="es">Por etapas</span><span class="en">In stages</span><span class="pt">Por etapas</span></span></div></div>
     </div>
-  </div>
-</div>
-</section>
-
-<section class="band offer" id="productos" style="padding-top:0">
-<div class="wrap">
-  <div class="txt">
-    <span class="kick"><span class="es">Productos propios</span><span class="en">Our own products</span><span class="pt">Produtos próprios</span></span>
-    <h2><span class="es">Además de proyectos a medida, creamos <span class="grad">productos propios.</span></span><span class="en">Beyond custom projects, we build <span class="grad">our own products.</span></span><span class="pt">Além de projetos sob medida, criamos <span class="grad">produtos próprios.</span></span></h2>
-    <p class="lead"><span class="es">Tomamos problemas que se repiten en muchas empresas y los convertimos en productos listos para usar, que se ponen en marcha mucho más rápido que un desarrollo desde cero.</span><span class="en">We take problems that come up again and again across companies and turn them into ready-to-use products that get running far faster than building from scratch.</span><span class="pt">Pegamos problemas que se repetem em muitas empresas e os transformamos em produtos prontos para usar, que entram em funcionamento muito mais rápido que um desenvolvimento do zero.</span></p>
-    <p class="small"><span class="es">Los primeros están en desarrollo. Si tenés un problema que te gustaría que resolvamos, contanos.</span><span class="en">The first ones are in development. If there's a problem you'd like us to solve, tell us.</span><span class="pt">Os primeiros estão em desenvolvimento. Se você tem um problema que gostaria que resolvêssemos, conte para nós.</span></p>
-  </div>
-  <div class="ticket">
-    <div class="row" style="grid-template-columns:minmax(0,1fr)">
-      <div><div class="k"><span class="es">Productos Yvy Lab</span><span class="en">Yvy Lab products</span><span class="pt">Produtos Yvy Lab</span></div><div class="big grad" style="white-space:normal"><span class="es">En desarrollo</span><span class="en">In development</span><span class="pt">Em desenvolvimento</span></div></div>
-    </div>
-    <ul class="chk">
-      <li><span class="es">Nacen de necesidades que vemos repetirse en muchas empresas</span><span class="en">Born from needs we see again and again across companies</span><span class="pt">Nascem de necessidades que vemos se repetir em muitas empresas</span></li>
-      <li><span class="es">Listos para usar, sin esperar un desarrollo desde cero</span><span class="en">Ready to use, with no wait for a build from scratch</span><span class="pt">Prontos para usar, sem esperar um desenvolvimento do zero</span></li>
-      <li><span class="es">Hechos por el mismo equipo que hace los proyectos a medida</span><span class="en">Made by the same team behind our custom projects</span><span class="pt">Feitos pela mesma equipe dos projetos sob medida</span></li>
-      <li><span class="es">Y si necesitás algo más, los adaptamos a tu empresa</span><span class="en">And if you need more, we adapt them to your business</span><span class="pt">E se precisar de mais, adaptamos à sua empresa</span></li>
-    </ul>
-    <a class="btn hot" data-wa2 href="https://wa.me/59899946874?text=Hola%20Yvy%20Lab%2C%20quiero%20saber%20cuando%20salgan%20sus%20productos." target="_blank" rel="noopener"><span class="es">Quiero saber cuando salgan</span><span class="en">Tell me when they launch</span><span class="pt">Quero saber quando lançarem</span></a>
   </div>
 </div>
 </section>
@@ -484,6 +461,25 @@ footer .meta{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 
   </div>
 </section>
 
+<section class="band prod" id="productos" style="padding-top:0">
+<div class="wrap"><div class="box">
+  <div class="txt">
+    <span class="kick"><span class="es">Productos propios</span><span class="en">Our own products</span><span class="pt">Produtos próprios</span></span>
+    <h2><span class="es">Además de proyectos a medida, creamos <span class="grad">productos propios.</span></span><span class="en">Beyond custom projects, we build <span class="grad">our own products.</span></span><span class="pt">Além de projetos sob medida, criamos <span class="grad">produtos próprios.</span></span></h2>
+    <p class="lead"><span class="es">Tomamos problemas que se repiten en muchas empresas y los convertimos en productos listos para usar.</span><span class="en">We take problems that come up again and again across companies and turn them into ready-to-use products.</span><span class="pt">Pegamos problemas que se repetem em muitas empresas e os transformamos em produtos prontos para usar.</span></p>
+  </div>
+  <div class="side">
+    <span class="tag"><i></i><span class="es">Los primeros, en desarrollo</span><span class="en">The first ones, in development</span><span class="pt">Os primeiros, em desenvolvimento</span></span>
+    <ul class="chk">
+        <li><span class="es">Listos para usar, sin esperar un desarrollo desde cero</span><span class="en">Ready to use, with no wait for a build from scratch</span><span class="pt">Prontos para usar, sem esperar um desenvolvimento do zero</span></li>
+        <li><span class="es">Hechos por el mismo equipo que hace los proyectos a medida</span><span class="en">Made by the same team behind our custom projects</span><span class="pt">Feitos pela mesma equipe dos projetos sob medida</span></li>
+        <li><span class="es">Y si necesitás algo más, los adaptamos a tu empresa</span><span class="en">And if you need more, we adapt them to your business</span><span class="pt">E se precisar de mais, adaptamos à sua empresa</span></li>
+    </ul>
+    <a class="btn" data-wa2 href="https://wa.me/59899946874?text=Hola%20Yvy%20Lab%2C%20quiero%20saber%20cuando%20salgan%20sus%20productos." target="_blank" rel="noopener"><span class="es">Quiero saber cuando salgan</span><span class="en">Tell me when they launch</span><span class="pt">Quero saber quando lançarem</span></a>
+  </div>
+</div></div>
+</section>
+
 <section class="band team" id="equipo" style="padding-top:0">
 <div class="wrap">
   <span class="kick"><span class="es">Equipo</span><span class="en">Team</span><span class="pt">Equipe</span></span>
@@ -530,6 +526,7 @@ footer .meta{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 
     <h2><span class="es">Lo que suelen preguntarnos.</span><span class="en">What people usually ask.</span><span class="pt">O que costumam nos perguntar.</span></h2>
   </div>
   <div>
+    <details><summary><span class="es">¿Qué son los productos de Yvy Lab?</span><span class="en">What are Yvy Lab products?</span><span class="pt">O que são os produtos da Yvy Lab?</span></summary><p><span class="es">Son soluciones listas para usar que creamos para problemas que se repiten en muchas empresas. Los primeros están en desarrollo; si querés que te avisemos cuando salgan, escribinos.</span><span class="en">They are ready-to-use solutions we build for problems that come up in many companies. The first ones are in development; if you'd like us to let you know when they launch, message us.</span><span class="pt">São soluções prontas para usar que criamos para problemas que se repetem em muitas empresas. Os primeiros estão em desenvolvimento; se quiser que avisemos quando forem lançados, fale conosco.</span></p></details>
     <details><summary><span class="es">¿Qué nube conviene: AWS, Google Cloud o Azure?</span><span class="en">Which cloud is best: AWS, Google Cloud or Azure?</span><span class="pt">Qual nuvem convém: AWS, Google Cloud ou Azure?</span></summary><p><span class="es">Depende de lo que ya usás. Si tu empresa trabaja con Microsoft 365, Azure suele encajar mejor; si no, comparamos costos en el diagnóstico y te recomendamos una con números.</span><span class="en">It depends on what you already use. If your company runs on Microsoft 365, Azure often fits best; otherwise we compare costs in the assessment and recommend one with numbers.</span><span class="pt">Depende do que você já usa. Se sua empresa trabalha com Microsoft 365, o Azure costuma encaixar melhor; se não, comparamos custos no diagnóstico e recomendamos uma com números.</span></p></details>
     <details><summary><span class="es">¿Por qué empezar con un diagnóstico?</span><span class="en">Why start with an assessment?</span><span class="pt">Por que começar com um diagnóstico?</span></summary><p><span class="es">Porque sin conocer tu sistema, cualquier presupuesto es una apuesta. Con el diagnóstico te damos un plan con plazos y presupuesto que no cambian.</span><span class="en">Because without knowing your system, any quote is a guess. The assessment lets us give you a plan with timelines and a quote that don't change.</span><span class="pt">Porque, sem conhecer seu sistema, qualquer orçamento é uma aposta. Com o diagnóstico damos um plano com prazos e orçamento que não mudam.</span></p></details>
     <details><summary><span class="es">¿Mi operación se frena mientras implementan?</span><span class="en">Will my operations stop while you implement?</span><span class="pt">Minha operação para durante a implementação?</span></summary><p><span class="es">Trabajamos por etapas, y los cambios grandes se hacen en horarios acordados con vos para que el trabajo diario siga.</span><span class="en">We work in stages, and big changes happen at times agreed with you, so daily work goes on.</span><span class="pt">Trabalhamos por etapas, e as mudanças grandes acontecem em horários combinados com você, para que o trabalho do dia a dia continue.</span></p></details>
